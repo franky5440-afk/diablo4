@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-27",
+  "found_date": "2026-11-28",
   "rank": 1
  },
  {
@@ -30,7 +30,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-27",
+  "found_date": "2026-11-28",
   "rank": 2
  },
  {
@@ -47,7 +47,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-27",
+  "found_date": "2026-11-28",
   "rank": 3
  },
  {
@@ -64,7 +64,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-27",
+  "found_date": "2026-11-28",
   "rank": 4
  },
  {
@@ -81,7 +81,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-27",
+  "found_date": "2026-11-28",
   "rank": 5
  },
  {
@@ -98,7 +98,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-27",
+  "found_date": "2026-11-28",
   "rank": 6
  },
  {
@@ -115,7 +115,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-27",
+  "found_date": "2026-11-28",
   "rank": 7
  },
  {
@@ -132,7 +132,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-27",
+  "found_date": "2026-11-28",
   "rank": 8
  },
  {
@@ -149,24 +149,24 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-27",
+  "found_date": "2026-11-28",
   "rank": 9
  },
  {
-  "id": "988d5bc3be329ae376f3d5188d42b9a7",
-  "title": "Apocalypse Warlock Endgame Guide",
-  "url": "https://mobalytics.gg/diablo-4/builds/warlock-apocalypse",
-  "author": "Sanctum",
-  "updated": "Sep 26, 2026",
-  "patch": "Season 15",
+  "id": "6108061ffff9416c240f53675e340c3b",
+  "title": "Whirlwind Leveling Guide",
+  "url": "https://mobalytics.gg/diablo-4/builds/barbarian-whirlwind-leveling-barb",
+  "author": "Cliptis",
+  "updated": "Nov 25, 2026",
+  "patch": "Season 16",
   "classes": [
-   "Warlock"
+   "Barbarian"
   ],
   "tags": [
-   "End Game"
+   "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-27",
+  "found_date": "2026-11-28",
   "rank": 10
  }
 ]
