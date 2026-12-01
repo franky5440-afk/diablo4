@@ -4,7 +4,7 @@
   "title": "MrRonit's Blazing Scream Endgame PERFECTED",
   "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-endgame-build",
   "author": "MrRonit",
-  "updated": "Nov 29, 2026",
+  "updated": "Dec 01, 2026",
   "patch": "Season 16",
   "classes": [
    "Warlock"
@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-30",
+  "found_date": "2026-12-01",
   "rank": 1
  },
  {
@@ -21,7 +21,7 @@
   "title": "MrRonit's Blazing Scream 1-70 FAST (Best Warlock Levelling Build)",
   "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-levelling-build",
   "author": "MrRonit",
-  "updated": "Nov 29, 2026",
+  "updated": "Nov 30, 2026",
   "patch": "Season 16",
   "classes": [
    "Warlock"
@@ -30,24 +30,24 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-30",
+  "found_date": "2026-12-01",
   "rank": 2
  },
  {
-  "id": "b77b8cc6a9ade16aac3f27d5828d3270",
-  "title": "Blazing Scream Warlock Endgame Build Guide",
-  "url": "https://mobalytics.gg/diablo-4/builds/warlock-blazing-scream",
-  "author": "AceOfSpades",
-  "updated": "Nov 29, 2026",
+  "id": "e6b8da655931ee6437e21bc012df245a",
+  "title": "Leap Druid - By NeverMind®",
+  "url": "https://mobalytics.gg/diablo-4/builds/druid-trample-endgame-build-guide",
+  "author": "NeverMind",
+  "updated": "Dec 01, 2026",
   "patch": "Season 16",
   "classes": [
-   "Warlock"
+   "Druid"
   ],
   "tags": [
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-30",
+  "found_date": "2026-12-01",
   "rank": 3
  },
  {
@@ -55,7 +55,7 @@
   "title": "Whirlwind",
   "url": "https://mobalytics.gg/diablo-4/builds/barbarian-whirl-wind-barb",
   "author": "Cliptis",
-  "updated": "Nov 26, 2026",
+  "updated": "Dec 01, 2026",
   "patch": "Season 16",
   "classes": [
    "Barbarian"
@@ -64,66 +64,32 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-30",
+  "found_date": "2026-12-01",
   "rank": 4
  },
  {
-  "id": "95aa84b29f8576d6eb99868a9d316d6a",
-  "title": "Shred - NeverMind®",
-  "url": "https://mobalytics.gg/diablo-4/builds/druid-shred-endgame-build-guide",
-  "author": "NeverMind",
-  "updated": "Nov 29, 2026",
-  "patch": "Season 15",
-  "classes": [
-   "Druid"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-11-30",
-  "rank": 5
- },
- {
-  "id": "db6fa5c01823f964ccddb3ca4da80f32",
-  "title": "MrRonit's Evade Hammerdin (Destroys Endgame!)",
-  "url": "https://mobalytics.gg/diablo-4/builds/evade-hammerdin-destroys-endgame",
-  "author": "MrRonit",
-  "updated": "Oct 18, 2026",
-  "patch": "Season 15",
-  "classes": [
-   "Paladin"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-11-30",
-  "rank": 6
- },
- {
-  "id": "d3fe20ba9f747ce5cee639f00935a45a",
-  "title": "MrRonit's Hammerdin Arbiter Levelling Guide (1-70)",
-  "url": "https://mobalytics.gg/diablo-4/builds/hammerdin-arbiter-levelling-guide-1-60",
-  "author": "MrRonit",
-  "updated": "Nov 29, 2026",
+  "id": "b77b8cc6a9ade16aac3f27d5828d3270",
+  "title": "Blazing Scream Warlock Endgame Build Guide",
+  "url": "https://mobalytics.gg/diablo-4/builds/warlock-blazing-scream",
+  "author": "AceOfSpades",
+  "updated": "Dec 01, 2026",
   "patch": "Season 16",
   "classes": [
-   "Paladin"
+   "Warlock"
   ],
   "tags": [
-   "Leveling"
+   "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-30",
-  "rank": 7
+  "found_date": "2026-12-01",
+  "rank": 5
  },
  {
   "id": "c370d71e77cf92c155d89966e83d2525",
   "title": "Dance of Knives Rogue Endgame Build Guide",
   "url": "https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives",
   "author": "M1PY",
-  "updated": "Nov 30, 2026",
+  "updated": "Dec 01, 2026",
   "patch": "Season 16",
   "classes": [
    "Rogue"
@@ -132,24 +98,58 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-30",
-  "rank": 8
+  "found_date": "2026-12-01",
+  "rank": 6
  },
  {
-  "id": "c14356c4b727538162cb105a9f6cca69",
-  "title": "S16💀LAZY SHADOW REAPERS!",
-  "url": "https://mobalytics.gg/diablo-4/builds/lazy-shadow-reapers-ancestral-mythic",
-  "author": "Bigdaddyden76",
-  "updated": "Nov 29, 2026",
+  "id": "d3fe20ba9f747ce5cee639f00935a45a",
+  "title": "MrRonit's Hammerdin Arbiter Levelling Guide (1-70)",
+  "url": "https://mobalytics.gg/diablo-4/builds/hammerdin-arbiter-levelling-guide-1-60",
+  "author": "MrRonit",
+  "updated": "Nov 30, 2026",
   "patch": "Season 16",
   "classes": [
-   "Necromancer"
+   "Paladin"
+  ],
+  "tags": [
+   "Leveling"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-01",
+  "rank": 7
+ },
+ {
+  "id": "db6fa5c01823f964ccddb3ca4da80f32",
+  "title": "MrRonit's Evade Hammerdin (Destroys Endgame!)",
+  "url": "https://mobalytics.gg/diablo-4/builds/evade-hammerdin-destroys-endgame",
+  "author": "MrRonit",
+  "updated": "Nov 30, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Paladin"
   ],
   "tags": [
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-30",
+  "found_date": "2026-12-01",
+  "rank": 8
+ },
+ {
+  "id": "1e02ba1f76bf687e4199a6c6181b1488",
+  "title": "Dance of Knives Leveling",
+  "url": "https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives-leveling",
+  "author": "M1PY",
+  "updated": "Dec 01, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Rogue"
+  ],
+  "tags": [
+   "Leveling"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-01",
   "rank": 9
  },
  {
@@ -166,7 +166,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-11-30",
+  "found_date": "2026-12-01",
   "rank": 10
  }
 ]
