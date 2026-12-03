@@ -13,25 +13,8 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-02",
+  "found_date": "2026-12-03",
   "rank": 1
- },
- {
-  "id": "9aec068e42c39987138a100cf0fc1c85",
-  "title": "MrRonit's Blazing Scream Endgame PERFECTED",
-  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-endgame-build",
-  "author": "MrRonit",
-  "updated": "Dec 01, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Warlock"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-02",
-  "rank": 2
  },
  {
   "id": "e6b8da655931ee6437e21bc012df245a",
@@ -47,7 +30,24 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-02",
+  "found_date": "2026-12-03",
+  "rank": 2
+ },
+ {
+  "id": "9aec068e42c39987138a100cf0fc1c85",
+  "title": "MrRonit's Blazing Scream Endgame PERFECTED",
+  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-endgame-build",
+  "author": "MrRonit",
+  "updated": "Dec 01, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Warlock"
+  ],
+  "tags": [
+   "End Game"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-03",
   "rank": 3
  },
  {
@@ -64,7 +64,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-02",
+  "found_date": "2026-12-03",
   "rank": 4
  },
  {
@@ -81,7 +81,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-02",
+  "found_date": "2026-12-03",
   "rank": 5
  },
  {
@@ -89,7 +89,7 @@
   "title": "Dance of Knives Leveling",
   "url": "https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives-leveling",
   "author": "M1PY",
-  "updated": "Dec 02, 2026",
+  "updated": "Dec 03, 2026",
   "patch": "Season 16",
   "classes": [
    "Rogue"
@@ -98,8 +98,25 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-02",
+  "found_date": "2026-12-03",
   "rank": 6
+ },
+ {
+  "id": "6c3c37dd93a25c2406a82f116f7314c0",
+  "title": "Lurkin's Shock Blizzard - Day 1 to T12",
+  "url": "https://mobalytics.gg/diablo-4/builds/sorcerer-sorc-leveling-build-chain-lightning",
+  "author": "Lurkin",
+  "updated": "Dec 03, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Sorcerer"
+  ],
+  "tags": [
+   "Leveling"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-03",
+  "rank": 7
  },
  {
   "id": "a7342881729e41e3ffd8f459f8a9dbc9",
@@ -115,25 +132,25 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-02",
-  "rank": 7
+  "found_date": "2026-12-03",
+  "rank": 8
  },
  {
-  "id": "6c3c37dd93a25c2406a82f116f7314c0",
-  "title": "Lurkin's Shock Blizzard - Day 1 to T12",
-  "url": "https://mobalytics.gg/diablo-4/builds/sorcerer-sorc-leveling-build-chain-lightning",
+  "id": "32e577f7e0e61efe3e8362e338b8ff87",
+  "title": "Orbital Ball Lightning",
+  "url": "https://mobalytics.gg/diablo-4/builds/ball-lightning-lurkin",
   "author": "Lurkin",
-  "updated": "Dec 02, 2026",
+  "updated": "Dec 03, 2026",
   "patch": "Season 16",
   "classes": [
    "Sorcerer"
   ],
   "tags": [
-   "Leveling"
+   "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-02",
-  "rank": 8
+  "found_date": "2026-12-03",
+  "rank": 9
  },
  {
   "id": "d3fe20ba9f747ce5cee639f00935a45a",
@@ -149,24 +166,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-02",
-  "rank": 9
- },
- {
-  "id": "32e577f7e0e61efe3e8362e338b8ff87",
-  "title": "Orbital Ball Lightning",
-  "url": "https://mobalytics.gg/diablo-4/builds/ball-lightning-lurkin",
-  "author": "Lurkin",
-  "updated": "Dec 02, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Sorcerer"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-02",
+  "found_date": "2026-12-03",
   "rank": 10
  }
 ]
