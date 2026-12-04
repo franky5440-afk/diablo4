@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-03",
+  "found_date": "2026-12-04",
   "rank": 1
  },
  {
@@ -21,7 +21,7 @@
   "title": "Leap Druid - By NeverMind®",
   "url": "https://mobalytics.gg/diablo-4/builds/druid-trample-endgame-build-guide",
   "author": "NeverMind",
-  "updated": "Dec 01, 2026",
+  "updated": "Dec 04, 2026",
   "patch": "Season 16",
   "classes": [
    "Druid"
@@ -30,7 +30,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-03",
+  "found_date": "2026-12-04",
   "rank": 2
  },
  {
@@ -47,7 +47,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-03",
+  "found_date": "2026-12-04",
   "rank": 3
  },
  {
@@ -64,7 +64,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-03",
+  "found_date": "2026-12-04",
   "rank": 4
  },
  {
@@ -81,7 +81,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-03",
+  "found_date": "2026-12-04",
   "rank": 5
  },
  {
@@ -98,8 +98,25 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-03",
+  "found_date": "2026-12-04",
   "rank": 6
+ },
+ {
+  "id": "a7342881729e41e3ffd8f459f8a9dbc9",
+  "title": "Dread Claws - AUTO BOMBER",
+  "url": "https://mobalytics.gg/diablo-4/builds/warlock-dread-claws",
+  "author": "AceOfSpades",
+  "updated": "Dec 04, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Warlock"
+  ],
+  "tags": [
+   "End Game"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-04",
+  "rank": 7
  },
  {
   "id": "6c3c37dd93a25c2406a82f116f7314c0",
@@ -115,24 +132,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-03",
-  "rank": 7
- },
- {
-  "id": "a7342881729e41e3ffd8f459f8a9dbc9",
-  "title": "Dread Claws - AUTO BOMBER",
-  "url": "https://mobalytics.gg/diablo-4/builds/warlock-dread-claws",
-  "author": "AceOfSpades",
-  "updated": "Dec 02, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Warlock"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-03",
+  "found_date": "2026-12-04",
   "rank": 8
  },
  {
@@ -140,7 +140,7 @@
   "title": "Orbital Ball Lightning",
   "url": "https://mobalytics.gg/diablo-4/builds/ball-lightning-lurkin",
   "author": "Lurkin",
-  "updated": "Dec 03, 2026",
+  "updated": "Dec 04, 2026",
   "patch": "Season 16",
   "classes": [
    "Sorcerer"
@@ -149,7 +149,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-03",
+  "found_date": "2026-12-04",
   "rank": 9
  },
  {
@@ -166,7 +166,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-03",
+  "found_date": "2026-12-04",
   "rank": 10
  }
 ]
