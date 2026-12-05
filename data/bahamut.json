@@ -1,124 +1,168 @@
 [
  {
+  "title": "【問題】請問電流能量充能這個銘印是怎麼算的?",
+  "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56487&tnum=1",
+  "author": "tommy547",
+  "replies": "2",
+  "time": "3 小時前",
+  "snippet": "請問電流能量充能這個銘印是怎麼算的? 看不太懂，是面板有幾顆就X幾%嗎? 還是放出去的? 謝謝",
+  "id": "854d8d4be3dde5e973cba87cb37bec67",
+  "source": "forum.gamer.com.tw",
+  "found_date": "2026-12-05"
+ },
+ {
+  "title": "【情報】以防有人不知道（賽季 16）",
+  "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56484&tnum=1",
+  "author": "noahming",
+  "replies": "3",
+  "time": "6 小時前",
+  "snippet": "以防有人跟我一樣 225 等才發現…… 綠色（赫拉迪姆）裝備可以拿去魔方三合一 綠色（赫拉迪姆）裝備可以拿去魔方三合一 綠色（赫拉迪姆）裝備可以拿去魔方三合一 例：品質 900",
+  "id": "ddb1e8a967bbdb7d320b2cf8423834b2",
+  "source": "forum.gamer.com.tw",
+  "found_date": "2026-12-05"
+ },
+ {
+  "title": "【問題】赫拉迪姆裝備銘印無法覆蓋！",
+  "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56483&tnum=1",
+  "author": "cokenotcola",
+  "replies": "5",
+  "time": "昨天 23:11",
+  "snippet": "身上綠色的裝備銘都是最低數值，重新覆蓋都沒有用，用一般傳奇裝備就可以！？除非是一開始就打到的就沒事？好奇怪，有人一樣嗎？還是有什麼機制問題？？",
+  "id": "e4388fb22ef3b6dbdf358bc09e9cb79d",
+  "source": "forum.gamer.com.tw",
+  "found_date": "2026-12-05"
+ },
+ {
+  "title": "【討論】D4的裝備外觀分享",
+  "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=322&tnum=379",
+  "author": "reccaling",
+  "replies": "490",
+  "time": "昨天 22:54",
+  "snippet": "這代的裝備真的都很有質感 還有露南半球的，歡迎大家一起分享",
+  "id": "4b9bfb78f3629fc83bd01dfcef6db7b2",
+  "source": "forum.gamer.com.tw",
+  "found_date": "2026-12-05"
+ },
+ {
+  "title": "【問題】這賽季回歸的人很少",
+  "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56482&tnum=2",
+  "author": "Yesjustdoit",
+  "replies": "17",
+  "time": "昨天 22:30",
+  "snippet": "有嚇到，是大家覺得這賽季偏無聊嗎？ 我以為回歸的至少也會來到基本盤 但這賽季好像連基本盤都沒有？ 套裝起飛賽季不香嗎",
+  "id": "2406aef1f3fa8cc34031c7295880df96",
+  "source": "forum.gamer.com.tw",
+  "found_date": "2026-12-05"
+ },
+ {
   "title": "【實況ON】新賽季開荒 歡迎來聊天",
   "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=55267&tnum=76",
   "author": "hulingnecro",
   "replies": "194",
-  "time": "45 分前",
+  "time": "昨天 19:14",
   "snippet": "摁...上一篇好像不小心刪掉了？ 大家好我是虎靈請多多指教 目前實況常駐在D4中 有需要我幫忙的，或是有問題都可以找我 氏族目前收人中 氏族音樂 氏族活動 單賽季滿280等+觀看實",
   "id": "a20bbe6ae8ed55cc66b543ce04108312",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
- },
- {
-  "title": "【問題】這賽季回歸的人很少",
-  "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56482&tnum=1",
-  "author": "Yesjustdoit",
-  "replies": "1",
-  "time": "1 小時前",
-  "snippet": "有嚇到，是大家覺得這賽季偏無聊嗎？ 我以為回歸的至少也會來到基本盤 但這賽季好像連基本盤都沒有？ 套裝起飛賽季不香嗎",
-  "id": "dbb332d54e98963865e1805417d9d80f",
-  "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【心得】如果這幾天有卡頓的情形，可以參考看看",
   "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=55890&tnum=5",
   "author": "kandyson2001",
   "replies": "11",
-  "time": "4 小時前",
+  "time": "昨天 15:48",
   "snippet": "懶人包: 找到你安裝在電腦的D4資料夾 找到以下兩個檔案 dstorage.dll 和 dstoragecore.dll 把這2個刪除 (已經試過改檔名的方式、但沒改善) 須注意 每隔一段時間 battle登入器會顯示需要更新",
   "id": "855e477d0d71c580a4cede5a855405f0",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【閒聊】大秘刷紅門材料",
   "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56481&tnum=1",
   "author": "dorami1987",
-  "replies": "3",
-  "time": "昨天 21:53",
+  "replies": "4",
+  "time": "前天 21:53",
   "snippet": "戰爭計劃點數 大秘把右邊兩個點開 就可以開刷了",
   "id": "1a9e2815207118c4c1d9001d99fdab9c",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【討論】S16 聖騎士疑惑",
   "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56480&tnum=1",
   "author": "herdyboy",
-  "replies": "16",
-  "time": "昨天 14:14",
+  "replies": "17",
+  "time": "前天 14:14",
   "snippet": "之前都沒有玩過聖騎士這季想要嘗試看看，想玩聖騎士目前有那些流派是比較好打，我是中老年按鍵太多會跟不上，本身也沒有鼠標自動工具，有去Maxroll 有看到盾牌衝聖騎士，想問",
   "id": "364e95ecdfcdeecdb9da64315a13253a",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【閒聊】斯寇伐斯逗留者 成就修復",
   "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56479&tnum=1",
   "author": "akihabara00",
   "replies": "0",
-  "time": "昨天 13:03",
+  "time": "前天 13:03",
   "snippet": "如題 剛剛玩了新賽季 直接先設定DLC2主城為最愛 然後探索了一下 按T回城 沒想到竟然修好這個成就了 我就在等暴雪幾時要修  事情是這樣的: 前幾季在農全城就 釣魚那些 剛好發現這",
   "id": "5314626d9b6d88d9516c350c21ec6e22",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【問題】D4的倉庫共用",
   "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56478&tnum=1",
   "author": "yungyi",
   "replies": "5",
-  "time": "昨天 11:58",
+  "time": "前天 11:58",
   "snippet": "請教大大們，我有買全部DLC，永恆有一隻5X多級的通關角色。 今天開始完S16，我想叫永恆那隻去準備一些裝備給S16新賽季的一級角色使用，但不知道要怎麼才能彼此的倉庫共用...",
   "id": "143051622cc9f9fdad8ad000034273f4",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【問題】為什麼我覺得我D4壞掉了?",
   "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56477&tnum=2",
   "author": "kswiss542",
   "replies": "11",
-  "time": "昨天 09:45",
+  "time": "前天 09:45",
   "snippet": "按快速鍵完全沒有反應，不然就是要等超級久，我也只不過上個賽季沒玩...",
   "id": "0626753ec9f35785196a5e282dbf7d7e",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【情報】馬斯克展示即時電腦操作 AI「Groktimus」遊玩《暗黑破壞神 4》僅憑畫面模擬人類鍵盤滑鼠操作引發討論",
   "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56476&tnum=1",
   "author": "as159357",
   "replies": "12",
-  "time": "前天 20:46",
+  "time": "12-02 20:46",
   "snippet": "特斯拉執行長伊隆·馬斯克（Elon Musk）今日凌晨以《暗黑破壞神 4》新賽季實況，展現由 SpaceX Superintelligence 與 Tesla Superintelligence 共同開發的即時電腦操作 AI 模型 Groktimus 操控遊戲角",
   "id": "4d5193d5115eb949f890207244da4083",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【問題】右上角小地圖的導引線如何改顏色?",
   "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56475&tnum=1",
   "author": "s5891249",
   "replies": "1",
-  "time": "前天 14:37",
+  "time": "12-02 14:37",
   "snippet": "想把上圖黃框裡的暗紅色指引線改其他顏色 請問該去哪調整? (找老半天 不知藏在哪= =) 感謝~",
   "id": "7dfbc6fd5efa31aae56535171f23dda9",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【問題】本地玩家巔峰300...",
   "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56473&tnum=1",
   "author": "ali100",
   "replies": "10",
-  "time": "前天 03:30",
+  "time": "12-02 03:30",
   "snippet": "本地玩家巔峰300... 新賽季03:30................ 又出蝦米BUG???",
   "id": "3929df38c14225721cfef38fd9621ef2",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【問題】第16賽季你要玩甚麼",
@@ -129,7 +173,7 @@
   "snippet": "第16賽季你要玩甚麼 多套裝系統 野蠻人 阿公+巨人 聽起來很有意思 德魯伊 動物園+電 法師 冰火....5重天?",
   "id": "d064e60765756d73e8f840a912390c4e",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【攻略】S16 重點資訊及開荒策略分享(附全職業攻略合輯)",
@@ -140,7 +184,7 @@
   "snippet": "大家好，我是87大王，上季獨行俠盜最高結算前5/術士前22的實況玩家。 本文將整理重點資訊與開荒策略給各位參考。 S16將於GMT+8時間(適用於台灣)的12月2的凌晨1點30分開始。 這張圖",
   "id": "0b31b1f8483ba83a25d2e14eb60ddd3d",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【問題】關於下載容量問題",
@@ -151,18 +195,18 @@
   "snippet": "請問我硬碟還有130幾G下載只要90幾G 為何老是容量不夠?之前都沒這問題啊.. 感謝解惑",
   "id": "40e0e4e1696c180d649a2e518b2d4798",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【閒聊】貼心提醒 十六賽季紫裝{不要}三合一轉換!!",
   "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56469&tnum=1",
   "author": "Aizawa1080",
-  "replies": "8",
+  "replies": "9",
   "time": "12-01 07:58",
   "snippet": "十六賽季紫裝{不要}三合一轉換!! 十六賽季紫裝{不要}三合一轉換!! 十六賽季紫裝{不要}三合一轉換!! 製作更新赫拉迪姆方塊 當可以使用雙手釘鎚的職業使用該種武器時，死靈法師赫",
   "id": "d2b1153d89397a37abc335135bed5a83",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  },
  {
   "title": "【閒聊】S15季末處處有溫情！卡關「虛假先知的回音」交易頻道求救，感謝大佬「維多里克」救援還送10把鑰匙！（附紀念影片）",
@@ -173,50 +217,6 @@
   "snippet": "這篇文章主要是想公開感謝在 S15 賽季末，於交易頻道回應我求救的好心玩家 維多里克 與同行的戰友們！ S15賽季末 , 要趕快解賽季任務 , 拿獎勵 , 然後提升戰力 , 更快收集恩惠幣 ,",
   "id": "224997c3d16fbafceeb527c0ee4cee05",
   "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
- },
- {
-  "title": "【閒聊】S15 主線劇情 EP.08 決戰莉莉絲！｜術士從零開始！重溫主線劇情 Lore Run",
-  "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=55927&tnum=2",
-  "author": "saberoo",
-  "replies": "1",
-  "time": "11-27 20:47",
-  "snippet": "遊戲動畫分享 S15開始了 , 聽說這賽季要玩術士 , 就來嘗試看看",
-  "id": "7b458d6bb66a04b1a2425f30b2c0b17b",
-  "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
- },
- {
-  "title": "【攻略】DLC2憎恨之王解謎 開啟乳牛關",
-  "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=54228&tnum=44",
-  "author": "r3nh4u",
-  "replies": "159",
-  "time": "11-27 13:47",
-  "snippet": "首先在本篇和DLC1憎恨之軀的解謎中，要拿到「精力藥水」和「鏽蝕的月牙砍刀」 本篇解謎請參考此篇文章: https://forum.gamer.com.tw/C.php?bsn=75105&snA=23859 DLC1憎恨之軀解謎請參考此篇: https:",
-  "id": "7eb9e05e57360130d9b270d1e669f8e6",
-  "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
- },
- {
-  "title": "【情報】《暗黑破壞神 4》第 16 賽季「泰瑞爾的險局」12 月 2 日登場 「征戰計畫」將迎接大型更新",
-  "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56461&tnum=1",
-  "author": "as159357",
-  "replies": "11",
-  "time": "11-25 14:14",
-  "snippet": "Blizzard 今（25）日宣布《暗黑破壞神 4》第 16 賽季「泰瑞爾的險局」即將於 12 月 2 日（三）推出，讓流浪者在探索遊戲終局時擁有比以往更多的選擇。 《暗黑破壞神 4》「征戰計畫」",
-  "id": "516bf04f0508138ccaf9bf9ad9870cbe",
-  "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
- },
- {
-  "title": "【問題】剛回鍋新手",
-  "url": "https://forum.gamer.com.tw/C.php?bsn=75105&snA=56460&tnum=1",
-  "author": "impage520",
-  "replies": "14",
-  "time": "11-25 00:32",
-  "snippet": "剛回來玩 玩聖騎士 發現一直死好難啊",
-  "id": "adac4233f8785225a11bd76b22c34171",
-  "source": "forum.gamer.com.tw",
-  "found_date": "2026-12-04"
+  "found_date": "2026-12-05"
  }
 ]

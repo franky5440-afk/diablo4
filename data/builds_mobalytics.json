@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-04",
+  "found_date": "2026-12-05",
   "rank": 1
  },
  {
@@ -30,7 +30,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-04",
+  "found_date": "2026-12-05",
   "rank": 2
  },
  {
@@ -47,7 +47,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-04",
+  "found_date": "2026-12-05",
   "rank": 3
  },
  {
@@ -64,7 +64,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-04",
+  "found_date": "2026-12-05",
   "rank": 4
  },
  {
@@ -81,24 +81,24 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-04",
+  "found_date": "2026-12-05",
   "rank": 5
  },
  {
-  "id": "1e02ba1f76bf687e4199a6c6181b1488",
-  "title": "Dance of Knives Leveling",
-  "url": "https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives-leveling",
-  "author": "M1PY",
-  "updated": "Dec 03, 2026",
+  "id": "9294a8f383e30d5b49435a220a06b23e",
+  "title": "Screamheart's Pit 140+ (No Leap) TRAMPLESLIDE Druid Build for Season 16",
+  "url": "https://mobalytics.gg/diablo-4/builds/druid-build-trampleslide-screamheart",
+  "author": "Screamheart",
+  "updated": "Dec 04, 2026",
   "patch": "Season 16",
   "classes": [
-   "Rogue"
+   "Druid"
   ],
   "tags": [
-   "Leveling"
+   "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-04",
+  "found_date": "2026-12-05",
   "rank": 6
  },
  {
@@ -115,25 +115,8 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-04",
+  "found_date": "2026-12-05",
   "rank": 7
- },
- {
-  "id": "6c3c37dd93a25c2406a82f116f7314c0",
-  "title": "Lurkin's Shock Blizzard - Day 1 to T12",
-  "url": "https://mobalytics.gg/diablo-4/builds/sorcerer-sorc-leveling-build-chain-lightning",
-  "author": "Lurkin",
-  "updated": "Dec 03, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Sorcerer"
-  ],
-  "tags": [
-   "Leveling"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-04",
-  "rank": 8
  },
  {
   "id": "32e577f7e0e61efe3e8362e338b8ff87",
@@ -149,24 +132,41 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-04",
-  "rank": 9
+  "found_date": "2026-12-05",
+  "rank": 8
  },
  {
-  "id": "d3fe20ba9f747ce5cee639f00935a45a",
-  "title": "MrRonit's Hammerdin Arbiter Levelling Guide (1-70)",
-  "url": "https://mobalytics.gg/diablo-4/builds/hammerdin-arbiter-levelling-guide-1-60",
-  "author": "MrRonit",
-  "updated": "Dec 01, 2026",
+  "id": "6c3c37dd93a25c2406a82f116f7314c0",
+  "title": "Lurkin's Shock Blizzard - Day 1 to T12",
+  "url": "https://mobalytics.gg/diablo-4/builds/sorcerer-sorc-leveling-build-chain-lightning",
+  "author": "Lurkin",
+  "updated": "Dec 05, 2026",
   "patch": "Season 16",
   "classes": [
-   "Paladin"
+   "Sorcerer"
   ],
   "tags": [
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-04",
+  "found_date": "2026-12-05",
+  "rank": 9
+ },
+ {
+  "id": "1e02ba1f76bf687e4199a6c6181b1488",
+  "title": "Dance of Knives Leveling",
+  "url": "https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives-leveling",
+  "author": "M1PY",
+  "updated": "Dec 03, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Rogue"
+  ],
+  "tags": [
+   "Leveling"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-05",
   "rank": 10
  }
 ]
