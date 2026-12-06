@@ -1,10 +1,10 @@
 [
  {
-  "id": "56b90b295c124cdf2753f40afae2cfad",
+  "id": "28d8a4b8eeb41f39ab87d951648e42a2",
   "title": "S16 Dread Claws Warlock: The Build That Plays Itself | P4wnyhof",
-  "url": "https://mobalytics.gg/diablo-4/builds/dread-claws-warlock-the-build-that-plays-itself-p4wnyhof",
+  "url": "https://mobalytics.gg/diablo-4/builds/p4wnyhof-warlock-dread-claws",
   "author": "p4wnyhof",
-  "updated": "Dec 01, 2026",
+  "updated": "Dec 05, 2026",
   "patch": "Season 16",
   "classes": [
    "Warlock"
@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-05",
+  "found_date": "2026-12-06",
   "rank": 1
  },
  {
@@ -30,7 +30,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-05",
+  "found_date": "2026-12-06",
   "rank": 2
  },
  {
@@ -47,7 +47,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-05",
+  "found_date": "2026-12-06",
   "rank": 3
  },
  {
@@ -64,7 +64,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-05",
+  "found_date": "2026-12-06",
   "rank": 4
  },
  {
@@ -81,7 +81,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-05",
+  "found_date": "2026-12-06",
   "rank": 5
  },
  {
@@ -89,7 +89,7 @@
   "title": "Screamheart's Pit 140+ (No Leap) TRAMPLESLIDE Druid Build for Season 16",
   "url": "https://mobalytics.gg/diablo-4/builds/druid-build-trampleslide-screamheart",
   "author": "Screamheart",
-  "updated": "Dec 04, 2026",
+  "updated": "Dec 05, 2026",
   "patch": "Season 16",
   "classes": [
    "Druid"
@@ -98,7 +98,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-05",
+  "found_date": "2026-12-06",
   "rank": 6
  },
  {
@@ -115,7 +115,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-05",
+  "found_date": "2026-12-06",
   "rank": 7
  },
  {
@@ -123,7 +123,7 @@
   "title": "Orbital Ball Lightning",
   "url": "https://mobalytics.gg/diablo-4/builds/ball-lightning-lurkin",
   "author": "Lurkin",
-  "updated": "Dec 04, 2026",
+  "updated": "Dec 06, 2026",
   "patch": "Season 16",
   "classes": [
    "Sorcerer"
@@ -132,7 +132,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-05",
+  "found_date": "2026-12-06",
   "rank": 8
  },
  {
@@ -149,24 +149,24 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-05",
+  "found_date": "2026-12-06",
   "rank": 9
  },
  {
-  "id": "1e02ba1f76bf687e4199a6c6181b1488",
-  "title": "Dance of Knives Leveling",
-  "url": "https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives-leveling",
-  "author": "M1PY",
-  "updated": "Dec 03, 2026",
+  "id": "2f66fcaee24cac650fc829824f4f41a5",
+  "title": "Ball Lightning Push T150",
+  "url": "https://mobalytics.gg/diablo-4/builds/zaramos-ball-lightning",
+  "author": "Zaramos",
+  "updated": "Dec 05, 2026",
   "patch": "Season 16",
   "classes": [
-   "Rogue"
+   "Sorcerer"
   ],
   "tags": [
-   "Leveling"
+   "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-05",
+  "found_date": "2026-12-06",
   "rank": 10
  }
 ]
