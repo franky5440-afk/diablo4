@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-06",
+  "found_date": "2026-12-07",
   "rank": 1
  },
  {
@@ -21,7 +21,7 @@
   "title": "Leap Druid - By NeverMind®",
   "url": "https://mobalytics.gg/diablo-4/builds/druid-trample-endgame-build-guide",
   "author": "NeverMind",
-  "updated": "Dec 04, 2026",
+  "updated": "Dec 06, 2026",
   "patch": "Season 16",
   "classes": [
    "Druid"
@@ -30,25 +30,8 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-06",
+  "found_date": "2026-12-07",
   "rank": 2
- },
- {
-  "id": "9aec068e42c39987138a100cf0fc1c85",
-  "title": "MrRonit's Blazing Scream Endgame PERFECTED",
-  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-endgame-build",
-  "author": "MrRonit",
-  "updated": "Dec 01, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Warlock"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-06",
-  "rank": 3
  },
  {
   "id": "57c9b523ebf7dae293beb52ffac4203c",
@@ -64,8 +47,8 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-06",
-  "rank": 4
+  "found_date": "2026-12-07",
+  "rank": 3
  },
  {
   "id": "9402cdeabbda98ec6a265058b538e3d5",
@@ -81,8 +64,8 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-06",
-  "rank": 5
+  "found_date": "2026-12-07",
+  "rank": 4
  },
  {
   "id": "9294a8f383e30d5b49435a220a06b23e",
@@ -98,7 +81,24 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-06",
+  "found_date": "2026-12-07",
+  "rank": 5
+ },
+ {
+  "id": "9aec068e42c39987138a100cf0fc1c85",
+  "title": "MrRonit's Blazing Scream Endgame PERFECTED",
+  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-endgame-build",
+  "author": "MrRonit",
+  "updated": "Dec 01, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Warlock"
+  ],
+  "tags": [
+   "End Game"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-07",
   "rank": 6
  },
  {
@@ -115,8 +115,25 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-06",
+  "found_date": "2026-12-07",
   "rank": 7
+ },
+ {
+  "id": "e9627f3a18fae94b0d3e62d3abd2f7d7",
+  "title": "Umbral Chains Warlock",
+  "url": "https://mobalytics.gg/diablo-4/builds/warlock-umbral-chains-endgame-build-guide",
+  "author": "AceOfSpades",
+  "updated": "Dec 06, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Warlock"
+  ],
+  "tags": [
+   "End Game"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-07",
+  "rank": 8
  },
  {
   "id": "32e577f7e0e61efe3e8362e338b8ff87",
@@ -132,8 +149,8 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-06",
-  "rank": 8
+  "found_date": "2026-12-07",
+  "rank": 9
  },
  {
   "id": "6c3c37dd93a25c2406a82f116f7314c0",
@@ -149,24 +166,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-06",
-  "rank": 9
- },
- {
-  "id": "2f66fcaee24cac650fc829824f4f41a5",
-  "title": "Ball Lightning Push T150",
-  "url": "https://mobalytics.gg/diablo-4/builds/zaramos-ball-lightning",
-  "author": "Zaramos",
-  "updated": "Dec 05, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Sorcerer"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-06",
+  "found_date": "2026-12-07",
   "rank": 10
  }
 ]
