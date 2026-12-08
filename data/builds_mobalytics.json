@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-07",
+  "found_date": "2026-12-08",
   "rank": 1
  },
  {
@@ -30,42 +30,8 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-07",
+  "found_date": "2026-12-08",
   "rank": 2
- },
- {
-  "id": "57c9b523ebf7dae293beb52ffac4203c",
-  "title": "MrRonit's Blazing Scream 1-70 FAST (Best Warlock Levelling Build)",
-  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-levelling-build",
-  "author": "MrRonit",
-  "updated": "Dec 01, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Warlock"
-  ],
-  "tags": [
-   "Leveling"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-07",
-  "rank": 3
- },
- {
-  "id": "9402cdeabbda98ec6a265058b538e3d5",
-  "title": "Lightning Storm – Leveling - By Nevermind®",
-  "url": "https://mobalytics.gg/diablo-4/builds/druid-lightning-storm-leveling-build-guide",
-  "author": "NeverMind",
-  "updated": "Dec 01, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Druid"
-  ],
-  "tags": [
-   "Leveling"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-07",
-  "rank": 4
  },
  {
   "id": "9294a8f383e30d5b49435a220a06b23e",
@@ -81,7 +47,41 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-07",
+  "found_date": "2026-12-08",
+  "rank": 3
+ },
+ {
+  "id": "57c9b523ebf7dae293beb52ffac4203c",
+  "title": "MrRonit's Blazing Scream 1-70 FAST (Best Warlock Levelling Build)",
+  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-levelling-build",
+  "author": "MrRonit",
+  "updated": "Dec 01, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Warlock"
+  ],
+  "tags": [
+   "Leveling"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-08",
+  "rank": 4
+ },
+ {
+  "id": "9402cdeabbda98ec6a265058b538e3d5",
+  "title": "Lightning Storm – Leveling - By Nevermind®",
+  "url": "https://mobalytics.gg/diablo-4/builds/druid-lightning-storm-leveling-build-guide",
+  "author": "NeverMind",
+  "updated": "Dec 01, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Druid"
+  ],
+  "tags": [
+   "Leveling"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-08",
   "rank": 5
  },
  {
@@ -98,32 +98,15 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-07",
+  "found_date": "2026-12-08",
   "rank": 6
- },
- {
-  "id": "a7342881729e41e3ffd8f459f8a9dbc9",
-  "title": "Dread Claws - AUTO BOMBER",
-  "url": "https://mobalytics.gg/diablo-4/builds/warlock-dread-claws",
-  "author": "AceOfSpades",
-  "updated": "Dec 04, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Warlock"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-07",
-  "rank": 7
  },
  {
   "id": "e9627f3a18fae94b0d3e62d3abd2f7d7",
   "title": "Umbral Chains Warlock",
   "url": "https://mobalytics.gg/diablo-4/builds/warlock-umbral-chains-endgame-build-guide",
   "author": "AceOfSpades",
-  "updated": "Dec 06, 2026",
+  "updated": "Dec 07, 2026",
   "patch": "Season 16",
   "classes": [
    "Warlock"
@@ -132,7 +115,24 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-07",
+  "found_date": "2026-12-08",
+  "rank": 7
+ },
+ {
+  "id": "a7342881729e41e3ffd8f459f8a9dbc9",
+  "title": "Dread Claws - AUTO BOMBER",
+  "url": "https://mobalytics.gg/diablo-4/builds/warlock-dread-claws",
+  "author": "AceOfSpades",
+  "updated": "Dec 07, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Warlock"
+  ],
+  "tags": [
+   "End Game"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-08",
   "rank": 8
  },
  {
@@ -140,7 +140,7 @@
   "title": "Orbital Ball Lightning",
   "url": "https://mobalytics.gg/diablo-4/builds/ball-lightning-lurkin",
   "author": "Lurkin",
-  "updated": "Dec 06, 2026",
+  "updated": "Dec 08, 2026",
   "patch": "Season 16",
   "classes": [
    "Sorcerer"
@@ -149,7 +149,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-07",
+  "found_date": "2026-12-08",
   "rank": 9
  },
  {
@@ -166,7 +166,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-07",
+  "found_date": "2026-12-08",
   "rank": 10
  }
 ]
