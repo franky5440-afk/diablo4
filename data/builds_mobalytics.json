@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-08",
+  "found_date": "2026-12-09",
   "rank": 1
  },
  {
@@ -30,7 +30,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-08",
+  "found_date": "2026-12-09",
   "rank": 2
  },
  {
@@ -47,7 +47,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-08",
+  "found_date": "2026-12-09",
   "rank": 3
  },
  {
@@ -64,7 +64,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-08",
+  "found_date": "2026-12-09",
   "rank": 4
  },
  {
@@ -81,7 +81,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-08",
+  "found_date": "2026-12-09",
   "rank": 5
  },
  {
@@ -98,7 +98,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-08",
+  "found_date": "2026-12-09",
   "rank": 6
  },
  {
@@ -115,7 +115,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-08",
+  "found_date": "2026-12-09",
   "rank": 7
  },
  {
@@ -132,7 +132,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-08",
+  "found_date": "2026-12-09",
   "rank": 8
  },
  {
@@ -149,24 +149,24 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-08",
+  "found_date": "2026-12-09",
   "rank": 9
  },
  {
-  "id": "6c3c37dd93a25c2406a82f116f7314c0",
-  "title": "Lurkin's Shock Blizzard - Day 1 to T12",
-  "url": "https://mobalytics.gg/diablo-4/builds/sorcerer-sorc-leveling-build-chain-lightning",
-  "author": "Lurkin",
+  "id": "2f66fcaee24cac650fc829824f4f41a5",
+  "title": "Ball Lightning Push T150",
+  "url": "https://mobalytics.gg/diablo-4/builds/zaramos-ball-lightning",
+  "author": "Zaramos",
   "updated": "Dec 05, 2026",
   "patch": "Season 16",
   "classes": [
    "Sorcerer"
   ],
   "tags": [
-   "Leveling"
+   "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-08",
+  "found_date": "2026-12-09",
   "rank": 10
  }
 ]
