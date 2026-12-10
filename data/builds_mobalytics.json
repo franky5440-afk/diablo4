@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-09",
+  "found_date": "2026-12-10",
   "rank": 1
  },
  {
@@ -30,7 +30,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-09",
+  "found_date": "2026-12-10",
   "rank": 2
  },
  {
@@ -47,25 +47,8 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-09",
+  "found_date": "2026-12-10",
   "rank": 3
- },
- {
-  "id": "57c9b523ebf7dae293beb52ffac4203c",
-  "title": "MrRonit's Blazing Scream 1-70 FAST (Best Warlock Levelling Build)",
-  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-levelling-build",
-  "author": "MrRonit",
-  "updated": "Dec 01, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Warlock"
-  ],
-  "tags": [
-   "Leveling"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-09",
-  "rank": 4
  },
  {
   "id": "9402cdeabbda98ec6a265058b538e3d5",
@@ -81,13 +64,13 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-09",
-  "rank": 5
+  "found_date": "2026-12-10",
+  "rank": 4
  },
  {
-  "id": "9aec068e42c39987138a100cf0fc1c85",
-  "title": "MrRonit's Blazing Scream Endgame PERFECTED",
-  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-endgame-build",
+  "id": "57c9b523ebf7dae293beb52ffac4203c",
+  "title": "MrRonit's Blazing Scream 1-70 FAST (Best Warlock Levelling Build)",
+  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-levelling-build",
   "author": "MrRonit",
   "updated": "Dec 01, 2026",
   "patch": "Season 16",
@@ -95,10 +78,27 @@
    "Warlock"
   ],
   "tags": [
+   "Leveling"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-10",
+  "rank": 5
+ },
+ {
+  "id": "d4a56f18dc014faf7322c2212656b53e",
+  "title": "Shadow Rogue Endgame Build Guide",
+  "url": "https://mobalytics.gg/diablo-4/builds/rogue-shadow-endgame-build-guide",
+  "author": "M1PY",
+  "updated": "Dec 07, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Rogue"
+  ],
+  "tags": [
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-09",
+  "found_date": "2026-12-10",
   "rank": 6
  },
  {
@@ -115,15 +115,15 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-09",
+  "found_date": "2026-12-10",
   "rank": 7
  },
  {
-  "id": "a7342881729e41e3ffd8f459f8a9dbc9",
-  "title": "Dread Claws - AUTO BOMBER",
-  "url": "https://mobalytics.gg/diablo-4/builds/warlock-dread-claws",
-  "author": "AceOfSpades",
-  "updated": "Dec 07, 2026",
+  "id": "9aec068e42c39987138a100cf0fc1c85",
+  "title": "MrRonit's Blazing Scream Endgame PERFECTED",
+  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-endgame-build",
+  "author": "MrRonit",
+  "updated": "Dec 01, 2026",
   "patch": "Season 16",
   "classes": [
    "Warlock"
@@ -132,8 +132,25 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-09",
+  "found_date": "2026-12-10",
   "rank": 8
+ },
+ {
+  "id": "a7342881729e41e3ffd8f459f8a9dbc9",
+  "title": "Dread Claws - AUTO BOMBER",
+  "url": "https://mobalytics.gg/diablo-4/builds/warlock-dread-claws",
+  "author": "AceOfSpades",
+  "updated": "Dec 09, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Warlock"
+  ],
+  "tags": [
+   "End Game"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-10",
+  "rank": 9
  },
  {
   "id": "32e577f7e0e61efe3e8362e338b8ff87",
@@ -149,24 +166,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-09",
-  "rank": 9
- },
- {
-  "id": "2f66fcaee24cac650fc829824f4f41a5",
-  "title": "Ball Lightning Push T150",
-  "url": "https://mobalytics.gg/diablo-4/builds/zaramos-ball-lightning",
-  "author": "Zaramos",
-  "updated": "Dec 05, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Sorcerer"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-09",
+  "found_date": "2026-12-10",
   "rank": 10
  }
 ]
