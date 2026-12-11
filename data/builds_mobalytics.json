@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-10",
+  "found_date": "2026-12-11",
   "rank": 1
  },
  {
@@ -30,8 +30,25 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-10",
+  "found_date": "2026-12-11",
   "rank": 2
+ },
+ {
+  "id": "d4a56f18dc014faf7322c2212656b53e",
+  "title": "Shadow Rogue Endgame Build Guide",
+  "url": "https://mobalytics.gg/diablo-4/builds/rogue-shadow-endgame-build-guide",
+  "author": "M1PY",
+  "updated": "Dec 11, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Rogue"
+  ],
+  "tags": [
+   "End Game"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-11",
+  "rank": 3
  },
  {
   "id": "9294a8f383e30d5b49435a220a06b23e",
@@ -47,59 +64,8 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-10",
-  "rank": 3
- },
- {
-  "id": "9402cdeabbda98ec6a265058b538e3d5",
-  "title": "Lightning Storm – Leveling - By Nevermind®",
-  "url": "https://mobalytics.gg/diablo-4/builds/druid-lightning-storm-leveling-build-guide",
-  "author": "NeverMind",
-  "updated": "Dec 01, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Druid"
-  ],
-  "tags": [
-   "Leveling"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-10",
+  "found_date": "2026-12-11",
   "rank": 4
- },
- {
-  "id": "57c9b523ebf7dae293beb52ffac4203c",
-  "title": "MrRonit's Blazing Scream 1-70 FAST (Best Warlock Levelling Build)",
-  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-levelling-build",
-  "author": "MrRonit",
-  "updated": "Dec 01, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Warlock"
-  ],
-  "tags": [
-   "Leveling"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-10",
-  "rank": 5
- },
- {
-  "id": "d4a56f18dc014faf7322c2212656b53e",
-  "title": "Shadow Rogue Endgame Build Guide",
-  "url": "https://mobalytics.gg/diablo-4/builds/rogue-shadow-endgame-build-guide",
-  "author": "M1PY",
-  "updated": "Dec 07, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Rogue"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-10",
-  "rank": 6
  },
  {
   "id": "e9627f3a18fae94b0d3e62d3abd2f7d7",
@@ -115,7 +81,41 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-10",
+  "found_date": "2026-12-11",
+  "rank": 5
+ },
+ {
+  "id": "9402cdeabbda98ec6a265058b538e3d5",
+  "title": "Lightning Storm – Leveling - By Nevermind®",
+  "url": "https://mobalytics.gg/diablo-4/builds/druid-lightning-storm-leveling-build-guide",
+  "author": "NeverMind",
+  "updated": "Dec 01, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Druid"
+  ],
+  "tags": [
+   "Leveling"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-11",
+  "rank": 6
+ },
+ {
+  "id": "57c9b523ebf7dae293beb52ffac4203c",
+  "title": "MrRonit's Blazing Scream 1-70 FAST (Best Warlock Levelling Build)",
+  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-levelling-build",
+  "author": "MrRonit",
+  "updated": "Dec 01, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Warlock"
+  ],
+  "tags": [
+   "Leveling"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-11",
   "rank": 7
  },
  {
@@ -132,7 +132,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-10",
+  "found_date": "2026-12-11",
   "rank": 8
  },
  {
@@ -140,7 +140,7 @@
   "title": "Dread Claws - AUTO BOMBER",
   "url": "https://mobalytics.gg/diablo-4/builds/warlock-dread-claws",
   "author": "AceOfSpades",
-  "updated": "Dec 09, 2026",
+  "updated": "Dec 10, 2026",
   "patch": "Season 16",
   "classes": [
    "Warlock"
@@ -149,7 +149,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-10",
+  "found_date": "2026-12-11",
   "rank": 9
  },
  {
@@ -166,7 +166,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-10",
+  "found_date": "2026-12-11",
   "rank": 10
  }
 ]
