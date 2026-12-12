@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-11",
+  "found_date": "2026-12-12",
   "rank": 1
  },
  {
@@ -30,7 +30,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-11",
+  "found_date": "2026-12-12",
   "rank": 2
  },
  {
@@ -47,32 +47,15 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-11",
+  "found_date": "2026-12-12",
   "rank": 3
- },
- {
-  "id": "9294a8f383e30d5b49435a220a06b23e",
-  "title": "Screamheart's Pit 140+ (No Leap) TRAMPLESLIDE Druid Build for Season 16",
-  "url": "https://mobalytics.gg/diablo-4/builds/druid-build-trampleslide-screamheart",
-  "author": "Screamheart",
-  "updated": "Dec 05, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Druid"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-11",
-  "rank": 4
  },
  {
   "id": "e9627f3a18fae94b0d3e62d3abd2f7d7",
   "title": "Umbral Chains Warlock",
   "url": "https://mobalytics.gg/diablo-4/builds/warlock-umbral-chains-endgame-build-guide",
   "author": "AceOfSpades",
-  "updated": "Dec 07, 2026",
+  "updated": "Dec 12, 2026",
   "patch": "Season 16",
   "classes": [
    "Warlock"
@@ -81,7 +64,24 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-11",
+  "found_date": "2026-12-12",
+  "rank": 4
+ },
+ {
+  "id": "9294a8f383e30d5b49435a220a06b23e",
+  "title": "Screamheart's Pit 140+ (No Leap) TRAMPLESLIDE Druid Build for Season 16",
+  "url": "https://mobalytics.gg/diablo-4/builds/druid-build-trampleslide-screamheart",
+  "author": "Screamheart",
+  "updated": "Dec 11, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Druid"
+  ],
+  "tags": [
+   "End Game"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-12",
   "rank": 5
  },
  {
@@ -98,7 +98,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-11",
+  "found_date": "2026-12-12",
   "rank": 6
  },
  {
@@ -115,7 +115,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-11",
+  "found_date": "2026-12-12",
   "rank": 7
  },
  {
@@ -132,7 +132,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-11",
+  "found_date": "2026-12-12",
   "rank": 8
  },
  {
@@ -149,7 +149,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-11",
+  "found_date": "2026-12-12",
   "rank": 9
  },
  {
@@ -166,7 +166,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-11",
+  "found_date": "2026-12-12",
   "rank": 10
  }
 ]
