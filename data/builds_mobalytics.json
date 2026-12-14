@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-13",
+  "found_date": "2026-12-14",
   "rank": 1
  },
  {
@@ -30,7 +30,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-13",
+  "found_date": "2026-12-14",
   "rank": 2
  },
  {
@@ -47,7 +47,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-13",
+  "found_date": "2026-12-14",
   "rank": 3
  },
  {
@@ -64,7 +64,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-13",
+  "found_date": "2026-12-14",
   "rank": 4
  },
  {
@@ -81,7 +81,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-13",
+  "found_date": "2026-12-14",
   "rank": 5
  },
  {
@@ -98,7 +98,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-13",
+  "found_date": "2026-12-14",
   "rank": 6
  },
  {
@@ -115,25 +115,8 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-13",
+  "found_date": "2026-12-14",
   "rank": 7
- },
- {
-  "id": "9aec068e42c39987138a100cf0fc1c85",
-  "title": "MrRonit's Blazing Scream Endgame PERFECTED",
-  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-endgame-build",
-  "author": "MrRonit",
-  "updated": "Dec 01, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Warlock"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-13",
-  "rank": 8
  },
  {
   "id": "a7342881729e41e3ffd8f459f8a9dbc9",
@@ -149,8 +132,8 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-13",
-  "rank": 9
+  "found_date": "2026-12-14",
+  "rank": 8
  },
  {
   "id": "32e577f7e0e61efe3e8362e338b8ff87",
@@ -166,7 +149,24 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-13",
+  "found_date": "2026-12-14",
+  "rank": 9
+ },
+ {
+  "id": "9aec068e42c39987138a100cf0fc1c85",
+  "title": "MrRonit's Blazing Scream Endgame PERFECTED",
+  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-endgame-build",
+  "author": "MrRonit",
+  "updated": "Dec 01, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Warlock"
+  ],
+  "tags": [
+   "End Game"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-14",
   "rank": 10
  }
 ]
