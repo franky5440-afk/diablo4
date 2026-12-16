@@ -13,7 +13,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-15",
+  "found_date": "2026-12-16",
   "rank": 1
  },
  {
@@ -30,7 +30,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-15",
+  "found_date": "2026-12-16",
   "rank": 2
  },
  {
@@ -47,7 +47,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-15",
+  "found_date": "2026-12-16",
   "rank": 3
  },
  {
@@ -55,7 +55,7 @@
   "title": "Umbral Chains Warlock",
   "url": "https://mobalytics.gg/diablo-4/builds/warlock-umbral-chains-endgame-build-guide",
   "author": "AceOfSpades",
-  "updated": "Dec 12, 2026",
+  "updated": "Dec 16, 2026",
   "patch": "Season 16",
   "classes": [
    "Warlock"
@@ -64,7 +64,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-15",
+  "found_date": "2026-12-16",
   "rank": 4
  },
  {
@@ -81,7 +81,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-15",
+  "found_date": "2026-12-16",
   "rank": 5
  },
  {
@@ -98,8 +98,25 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-15",
+  "found_date": "2026-12-16",
   "rank": 6
+ },
+ {
+  "id": "a7342881729e41e3ffd8f459f8a9dbc9",
+  "title": "Dread Claws - AUTO BOMBER",
+  "url": "https://mobalytics.gg/diablo-4/builds/warlock-dread-claws",
+  "author": "AceOfSpades",
+  "updated": "Dec 16, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Warlock"
+  ],
+  "tags": [
+   "End Game"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-16",
+  "rank": 7
  },
  {
   "id": "57c9b523ebf7dae293beb52ffac4203c",
@@ -115,24 +132,7 @@
    "Leveling"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-15",
-  "rank": 7
- },
- {
-  "id": "a7342881729e41e3ffd8f459f8a9dbc9",
-  "title": "Dread Claws - AUTO BOMBER",
-  "url": "https://mobalytics.gg/diablo-4/builds/warlock-dread-claws",
-  "author": "AceOfSpades",
-  "updated": "Dec 10, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Warlock"
-  ],
-  "tags": [
-   "End Game"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-15",
+  "found_date": "2026-12-16",
   "rank": 8
  },
  {
@@ -149,7 +149,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-15",
+  "found_date": "2026-12-16",
   "rank": 9
  },
  {
@@ -166,7 +166,7 @@
    "End Game"
   ],
   "source": "mobalytics",
-  "found_date": "2026-12-15",
+  "found_date": "2026-12-16",
   "rank": 10
  }
 ]

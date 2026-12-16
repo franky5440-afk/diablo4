@@ -1,15 +1,15 @@
 {
  "builds_maxroll": "2026-11-13 03:54",
- "builds_mobalytics": "2026-12-15 17:24",
- "builds_d2core": "2026-12-15 17:24",
- "bahamut": "2026-12-14 11:27",
- "_last_run": "2026-12-15 18:11",
+ "builds_mobalytics": "2026-12-16 10:28",
+ "builds_d2core": "2026-12-16 10:28",
+ "bahamut": "2026-12-16 10:34",
+ "_last_run": "2026-12-16 10:34",
  "builds_primary": "d2core CloudBase Hot Top10 (Maxroll·Mobalytics fallback)",
- "videos_hot_zh": "2026-12-15 17:45",
- "videos_new_zh": "2026-12-15 17:45",
- "videos_hot_en": "2026-12-15 18:06",
- "videos_new_en": "2026-12-15 18:06",
- "videos_hot_ja": "2026-12-15 18:11",
- "videos_new_ja": "2026-12-15 18:11",
- "tweets": "2026-12-15 18:11"
+ "videos_hot_zh": "2026-12-16 10:31",
+ "videos_new_zh": "2026-12-16 10:31",
+ "videos_hot_en": "2026-12-16 10:33",
+ "videos_new_en": "2026-12-16 10:33",
+ "videos_hot_ja": "2026-12-16 10:34",
+ "videos_new_ja": "2026-12-16 10:34",
+ "tweets": "2026-12-16 10:34"
 }
