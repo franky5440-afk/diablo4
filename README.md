@@ -45,6 +45,14 @@ GitHub Actions：每日 UTC 00:00（`deploy.yml`）跑 scraper、建站、部署
 - 前端點卡開詳情抽屜（摘要先看、外連在抽屜底部），不搬攻略內文。舊季資料（如 Season 15）標灰且預設隱藏。
 - hero：桌機 100vh／手機 60vh，CTA 首屏可見；已預留 `<video>` 介面（`static/hero.mp4`＋`static/hero-poster.webp`，poster 暫用 lilith 靜圖，影片版待換）。
 
+## SEO 基礎包（2026-12-18）
+
+> `AGENTS.md` 被 `.gitignore` 排除、不推上 PUBLIC repo，故 SEO 約定只記在 README。
+
+- `templates/index.html` head：meta description（繁中）、meta robots `index,follow`、canonical、Open Graph（`og:image` 用 `static/hero-poster.webp`）、`twitter:card summary_large_image`、JSON-LD `WebSite`（`inLanguage: zh-Hant`）。Flask 本機版與 Pages 版共用同一份 head。
+- 預渲染：`build_site.py` 把 `builds_all` 前 30 筆（標題＋職業＋來源＋外連，全部 HTML escape）注入產出 `site/index.html` 的 BD 列表容器 `<!--PRERENDER-->` 佔位，附 `<noscript>` 說明；JS 載入後照常重渲染覆蓋。Flask 本機版佔位為空註解，不破版。改 template 時不要刪掉該佔位。
+- `build_site.py write_seo_files()` 產出 `site/robots.txt`、`site/sitemap.xml`（首頁 URL，`lastmod` 為 build 日期）、`site/llms.txt`（站名／簡介／主要內容／每日更新，供 AI 爬蟲讀）。`site/` 是 Pages artifact（`deploy.yml` 部署 `site/` 內容），不 commit。
+
 ## BD 來源說明
 
 - **主來源（live）**：暗黑核 https://www.d2core.com/d4/builds

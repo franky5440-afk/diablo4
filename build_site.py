@@ -8,6 +8,7 @@ BD 正規化（比照 poe2 決策層重構）只發生在產出的 site.json，�
 - 影片加 labels（標題關鍵字標籤）
 app.py 本機版 import enrich() 共用同一套邏輯。
 """
+import html
 import json
 import re
 import shutil
@@ -315,6 +316,94 @@ def enrich(merged, today=None):
     return merged
 
 
+# ---------------------------------------------------------------- SEO 基礎包
+# GitHub Pages 部署的是 site/ 內容（.github/workflows/deploy.yml upload-pages-artifact
+# path: site），所以 robots.txt / sitemap.xml / llms.txt 與預渲染 HTML 都寫進 site/。
+SITE_URL = "https://franky5440-afk.github.io/diablo4/"
+SOURCE_LABELS = {"d2core": "暗黑核 d2core", "mobalytics": "Mobalytics", "maxroll": "Maxroll"}
+PRERENDER_PLACEHOLDER = "<!--PRERENDER-->"
+PRERENDER_LIMIT = 30
+
+LLMS_TXT = """# 暗黑破壞神4 攻略武庫 | Diablo 4 Guide Hub
+
+> 暗黑破壞神4（Diablo 4）攻略彙整站，每日自動更新。彙整三來源 BD 構築並可依職業、開荒／練等／終局階段與賽季篩選，另收錄攻略影片、巴哈姆特討論、X 推文與劇情小說。
+
+- 網站：https://franky5440-afk.github.io/diablo4/
+- 語言：繁體中文（zh-Hant）
+- 更新頻率：每日自動更新（GitHub Actions 每日抓取並重新建站部署）
+
+## 主要內容
+
+- BD 構築彙整：合併 Maxroll、Mobalytics、暗黑核 d2core 三來源的 Diablo 4 build，含職業、階段（開荒／練等／終局）、賽季與來源外連；本站只做彙整與篩選，攻略內文請至各來源原站閱讀。
+- 熱門／最新攻略影片：近 30 天熱門 TOP10 與最新發布的 YouTube 攻略影片，分中文／English／日本語。
+- 巴哈討論：巴哈姆特暗黑破壞神4哈啦板最新討論彙整。
+- X 推文：Diablo 相關 X（Twitter）推文彙整。
+- 劇情小說：暗黑破壞神4主線與 DLC 的原創敘事改寫章回小說（非官方劇本，含劇透）。
+
+## BD 來源
+
+- Maxroll：https://maxroll.gg/d4/build-guides
+- Mobalytics：https://mobalytics.gg/diablo-4/builds
+- 暗黑核 d2core：https://www.d2core.com/d4/builds
+"""
+
+
+def prerender_builds_html(builds, limit=PRERENDER_LIMIT):
+    """builds_all 前 N 筆靜態 HTML，注入 site/index.html 的 BD 列表容器。
+
+    讓搜尋引擎不跑 JS 也讀得到 BD 標題／職業／來源／外連；前端 JS 載入後
+    renderBuilds() 會以 innerHTML 重渲染覆蓋。所有外部文字一律 HTML escape。
+    Flask 本機版 template 只有佔位註解，不受影響。
+    """
+    items = []
+    for b in (builds or [])[:limit]:
+        title = html.escape(str(b.get("title") or "未命名 BD"))
+        class_zh, class_name = b.get("class_zh"), b.get("class_name")
+        if class_zh and class_name:
+            class_label = f"{class_zh}（{class_name}）"
+        else:
+            class_label = class_zh or class_name or "職業未標示"
+        source_label = SOURCE_LABELS.get(b.get("source"), b.get("source") or "來源未標示")
+        meta = html.escape(f"職業：{class_label}｜來源：{source_label}")
+        url = str(b.get("url") or "")
+        if url.startswith(("https://", "http://")):
+            link = (f'<a href="{html.escape(url, quote=True)}" '
+                    f'target="_blank" rel="noopener noreferrer">{title}</a>')
+        else:
+            link = f"<span>{title}</span>"
+        items.append(f"      <li>{link} <span>{meta}</span></li>")
+    if not items:
+        return ""
+    return (
+        "<noscript><p>本站互動篩選需啟用 JavaScript；未啟用時可直接點開下方 BD 連結前往各來源攻略。</p></noscript>\n"
+        '    <ul class="prerender-builds">\n'
+        + "\n".join(items)
+        + "\n    </ul>"
+    )
+
+
+def write_seo_files(build_date=None):
+    """產出 site/robots.txt、site/sitemap.xml、site/llms.txt。"""
+    build_date = build_date or date.today()
+    (SITE / "robots.txt").write_text(
+        "User-agent: *\n"
+        "Allow: /\n"
+        f"Sitemap: {SITE_URL}sitemap.xml\n",
+        encoding="utf-8",
+    )
+    (SITE / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        "  <url>\n"
+        f"    <loc>{SITE_URL}</loc>\n"
+        f"    <lastmod>{build_date.isoformat()}</lastmod>\n"
+        "  </url>\n"
+        "</urlset>\n",
+        encoding="utf-8",
+    )
+    (SITE / "llms.txt").write_text(LLMS_TXT, encoding="utf-8")
+
+
 def main():
     merged = {}
     for name in SECTIONS:
@@ -335,7 +424,16 @@ def main():
     (DATA / "story.json").write_text(story_payload, encoding="utf-8")
     (SITE / "data" / "story.json").write_text(story_payload, encoding="utf-8")
 
-    shutil.copy(BASE / "templates" / "index.html", SITE / "index.html")
+    # 預渲染：把 builds_all 前 30 筆靜態 HTML 注入 BD 列表容器佔位，
+    # JS 載入後照常重渲染覆蓋；Flask 本機版 template 佔位為空註解、不破版。
+    template = (BASE / "templates" / "index.html").read_text(encoding="utf-8")
+    prerender = prerender_builds_html(merged.get("builds_all"))
+    if PRERENDER_PLACEHOLDER in template:
+        index_html = template.replace(PRERENDER_PLACEHOLDER, prerender, 1)
+    else:
+        index_html = template.replace("</body>", f"{prerender}\n</body>", 1)
+    (SITE / "index.html").write_text(index_html, encoding="utf-8")
+    write_seo_files()
     shutil.copytree(BASE / "static", SITE / "static")
     vol_summary = ", ".join(
         f"{v['id']}={v['chapter_count']}" for v in story.get("volumes", [])
