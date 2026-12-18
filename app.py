@@ -4,6 +4,8 @@ from pathlib import Path
 
 from flask import Flask, jsonify, render_template, request, send_from_directory
 
+from build_site import enrich
+
 BASE = Path(__file__).resolve().parent
 DATA = BASE / "data"
 
@@ -37,13 +39,14 @@ def index():
 @app.get("/api/data")
 def api_data():
     out = {s: load(s) for s in SECTIONS}
+    enrich(out)  # 與 build_site.py 同一套正規化（builds_all / class_stats / labels）
     return jsonify(out)
 
 
 def match(item, q):
     hay = " ".join(str(item.get(k) or "") for k in (
         "title", "snippet", "channel", "source", "author", "author_name", "text",
-        "classes", "tags", "patch",
+        "classes", "tags", "patch", "class_name", "class_zh", "labels",
     )).lower()
     return all(w in hay for w in q.split())
 
@@ -53,7 +56,9 @@ def api_search():
     q = (request.args.get("q") or "").strip().lower()
     if not q:
         return jsonify({"query": "", "builds": [], "hot": [], "new": [], "bahamut": [], "tweets": [], "total": 0})
-    builds = [b for s in ("builds_d2core", "builds_mobalytics", "builds_maxroll") for b in load(s) if match(b, q)]
+    merged = {s: load(s) for s in SECTIONS}
+    enrich(merged)
+    builds = [b for b in merged["builds_all"] if match(b, q)]
     hot = [v for s in ("videos_hot_zh", "videos_hot_en", "videos_hot_ja") for v in load(s) if match(v, q)]
     new = [v for s in ("videos_new_zh", "videos_new_en", "videos_new_ja") for v in load(s) if match(v, q)]
     baha = [b for b in load("bahamut") if match(b, q)]
