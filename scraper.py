@@ -160,7 +160,7 @@ D2CORE_TCB_DATA_VERSION = "2020-01-10"
 D2CORE_APP_SIGN = "diablocore"
 D2CORE_APP_ACCESS_KEY_ID = 1
 D2CORE_APP_ACCESS_KEY = "ed6fe96e6ca08acf392d360094a58477"
-D2CORE_SEASON = 15  # DEFAULT_BUILD_SEASON_BY_GAME.d4 in SPA
+D2CORE_SEASON = 16  # 當季；新賽季開了往上加，抓不到會自動退一季
 
 MOBA_BUILDS_URL = "https://mobalytics.gg/diablo-4/builds"
 MOBA_GQL_URL = "https://mobalytics.gg/api/diablo-4/v1/graphql/query"
@@ -257,7 +257,7 @@ def localize_d2core_item(item: dict) -> dict:
     return item
 
 
-def scrape_d2core():
+def _scrape_d2core_season(season):
     """CloudBase function-planner-queryplanlist → Hot Top10（rawScore）。
 
     絕不要打 api.d2core.com（ACCESS_TOKEN_EMPTY）。失敗時回空 list，
@@ -267,7 +267,7 @@ def scrape_d2core():
     request_data = {
         "pageIndex": 1,
         "pageSize": BUILD_TOP_N,
-        "condition": {"game": "d4", "season": D2CORE_SEASON},
+        "condition": {"game": "d4", "season": season},
         "orderBy": ["rawScore", "desc", "_createTime", "desc"],
         "enableVariant": True,
         "token": "",
@@ -331,7 +331,7 @@ def scrape_d2core():
             "url": link,
             "author": "",
             "updated": raw.get("_updateTime") or raw.get("_createTime"),
-            "patch": f"Season {raw.get('season') or D2CORE_SEASON}",
+            "patch": f"Season {raw.get('season') or season}",
             "classes": [char] if char else [],
             "tags": tags,
             "source": "d2core",
@@ -341,6 +341,15 @@ def scrape_d2core():
             "description": desc[:200] if desc else "",
         })
     return [localize_d2core_item(x) for x in out]
+
+
+def scrape_d2core():
+    """先抓當季，空了退一季（新賽季初期暗黑核可能還沒資料）。"""
+    for season in (D2CORE_SEASON, D2CORE_SEASON - 1):
+        items = _scrape_d2core_season(season)
+        if items:
+            return items
+    return []
 
 
 def fetch_moba_builds(limit):
