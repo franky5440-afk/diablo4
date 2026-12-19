@@ -11,9 +11,9 @@ const I18N = {
     heroLede: "十大 BD・熱門影片・巴哈討論・攻略錦集・劇情小說，每日自動彙整。",
     searchPlaceholder: "搜尋 BD、影片、討論、推文…", searchBtn: "搜尋",
     ctaBuilds: "十大 BD", ctaHot: "熱門影片", ctaNew: "最新影片",
-    ctaBahamut: "巴哈討論", ctaTweets: "X 推文", ctaFaq: "攻略錦集", ctaStory: "劇情小說",
+    ctaBahamut: "巴哈討論", ctaTweets: "X 推文", ctaFaq: "攻略錦集", ctaSeasons: "賽季介紹", ctaStory: "劇情小說",
     tabBuilds: "十大 BD", tabHot: "熱門影片 TOP10（30 天內）", tabNew: "最新影片",
-    tabBahamut: "巴哈討論區", tabTweets: "X 推文", tabFaq: "攻略錦集", tabStory: "劇情小說",
+    tabBahamut: "巴哈討論區", tabTweets: "X 推文", tabFaq: "攻略錦集", tabSeasons: "賽季介紹", tabStory: "劇情小說",
     clearSearch: "✕ 清除搜尋",
     buildsTitle: "十大 BD", classStatsAria: "職業跨來源對照",
     buildFilterPlaceholder: "即時篩選 BD 關鍵字…",
@@ -61,6 +61,8 @@ const I18N = {
     noResults: (q) => `找不到符合「${q}」的內容。`,
     faqMeta: (n, date) => `共 ${n} 題 · 最新 ${date}`,
     faqAll: "全部", faqEmpty: "尚無符合的問答。", faqSource: "來源",
+    seasonsTitle: "賽季介紹 — 歷代賽季", seasonsMeta: (n) => `共 ${n} 個賽季`,
+    seasonCurrent: "進行中", seasonEmpty: "尚無賽季資料。",
     faqCat_新手入門: "新手入門", faqCat_BD配裝: "BD配裝", faqCat_終局玩法: "終局玩法",
     faqCat_裝備詞綴: "裝備詞綴", faqCat_Boss機制: "Boss機制", faqCat_系統機制: "系統機制",
   },
@@ -69,9 +71,9 @@ const I18N = {
     heroLede: "Top builds, videos, forum threads, guide Q&A and story — updated daily.",
     searchPlaceholder: "Search builds, videos, threads, posts…", searchBtn: "Search",
     ctaBuilds: "Top Builds", ctaHot: "Top Videos", ctaNew: "Latest",
-    ctaBahamut: "Bahamut", ctaTweets: "X Posts", ctaFaq: "Guide Q&A", ctaStory: "Story",
+    ctaBahamut: "Bahamut", ctaTweets: "X Posts", ctaFaq: "Guide Q&A", ctaSeasons: "Seasons", ctaStory: "Story",
     tabBuilds: "Top Builds", tabHot: "Top Videos (30 Days)", tabNew: "Latest Videos",
-    tabBahamut: "Bahamut Forum", tabTweets: "X Posts", tabFaq: "Guide Digest", tabStory: "Story",
+    tabBahamut: "Bahamut Forum", tabTweets: "X Posts", tabFaq: "Guide Digest", tabSeasons: "Seasons", tabStory: "Story",
     clearSearch: "✕ Clear search",
     buildsTitle: "Top Builds", classStatsAria: "Class comparison across sources",
     buildFilterPlaceholder: "Filter builds by keyword…",
@@ -119,6 +121,8 @@ const I18N = {
     noResults: (q) => `Nothing matches “${q}”.`,
     faqMeta: (n, date) => `${n} questions · latest ${date}`,
     faqAll: "All", faqEmpty: "No matching Q&A yet.", faqSource: "Source",
+    seasonsTitle: "Seasons — Season History", seasonsMeta: (n) => `${n} seasons`,
+    seasonCurrent: "Current", seasonEmpty: "No season data yet.",
     faqCat_新手入門: "Getting Started", faqCat_BD配裝: "Builds & Gear", faqCat_終局玩法: "Endgame",
     faqCat_裝備詞綴: "Gear & Affixes", faqCat_Boss機制: "Boss Mechanics", faqCat_系統機制: "Game Systems",
   },
@@ -177,7 +181,7 @@ function fitSelects() {
 function renderAll() {
   renderClassOptions();
   renderClassStats(); renderBuilds(); renderVideos(); renderBahamut();
-  renderTweets(); renderFaq(); renderMeta();
+  renderTweets(); renderFaq(); renderSeasons(); renderMeta();
   if (storyState.data) renderStoryVolume(storyState.volumeId || "main");
   fitSelects();
   if (state.drawerBuild && !$("#buildDrawer").classList.contains("hidden")) {
@@ -480,6 +484,50 @@ function renderFaq() {
       </article>`).join("");
   }
   listEl.innerHTML = html;
+}
+
+
+/* ---------- 賽季介紹（歷代賽季，中英雙版） ---------- */
+function seasonIntroHtml(text) {
+  const lines = String(text || "").split(/\n+/).map((l) => l.trim()).filter(Boolean);
+  let html = "", inList = false;
+  for (const line of lines) {
+    if (line.startsWith("- ") || line.startsWith("・")) {
+      if (!inList) { html += "<ul>"; inList = true; }
+      html += `<li>${esc(line.replace(/^(- |・)/, ""))}</li>`;
+    } else {
+      if (inList) { html += "</ul>"; inList = false; }
+      html += `<p>${esc(line)}</p>`;
+    }
+  }
+  if (inList) html += "</ul>";
+  return html;
+}
+
+function renderSeasons() {
+  const box = $("#seasonsList");
+  if (!box || !state.data) return;
+  const list = ((state.data.seasons || {}).seasons || [])
+    .slice().sort((a, b) => String(b.start_date || "").localeCompare(String(a.start_date || "")));
+  const meta = $("#seasonsMeta");
+  if (meta) meta.textContent = list.length ? t("seasonsMeta", list.length) : "";
+  if (!list.length) { box.innerHTML = `<p class="empty-msg">${esc(t("seasonEmpty"))}</p>`; return; }
+  box.innerHTML = list.map((it) => {
+    const name = state.lang === "en" ? (it.name_en || it.name_zh) : (it.name_zh || it.name_en);
+    const alt = state.lang === "en" ? it.name_zh : it.name_en;
+    const intro = state.lang === "en" ? (it.intro_en || it.intro_zh) : (it.intro_zh || it.intro_en);
+    const dates = `${it.start_date || ""} – ${it.end_date || ""}`;
+    return `<article class="season-card">
+      <div class="season-head">
+        <h3>${esc(name || "")}${alt && alt !== name ? ` <span class="season-alt">${esc(alt)}</span>` : ""}</h3>
+        ${it.end_date ? "" : `<span class="season-badge">${esc(t("seasonCurrent"))}</span>`}
+      </div>
+      <div class="season-meta">${it.version ? `${esc(it.version)} · ` : ""}${esc(dates)}</div>
+      <div class="season-intro">${seasonIntroHtml(intro)}</div>
+      <div class="faq-foot">${(it.sources || []).map((src) =>
+        `<a href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">${esc(src.title || t("faqSource"))}</a>`).join("")}</div>
+    </article>`;
+  }).join("");
 }
 
 function initFaq() {

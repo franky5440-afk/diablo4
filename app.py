@@ -16,6 +16,7 @@ SECTIONS = [
     "bahamut",
     "tweets_zh", "tweets_en", "tweets_ja",
     "faq",
+    "seasons",
     "meta",
 ]
 

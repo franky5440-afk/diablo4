@@ -1,0 +1,356 @@
+{
+  "seasons": [
+    {
+      "id": "season-1",
+      "name_en": "Season of the Malignant",
+      "name_zh": "惡疫魔賽季",
+      "version": "Season 1",
+      "start_date": "2023-07-20",
+      "end_date": "2023-10-16",
+      "intro_zh": "《暗黑破壞神 IV》首個賽季延續主線之後的故事：莉莉絲的腐化催生出惡疫魔，牠們在聖休亞瑞各地瘋狂攻擊生者。玩家與光明聖教前牧師柯蒙合作，調查這場神秘疾病的源頭，並學習把惡疫魔的力量反過來為自己所用。本季同時建立了賽季界域、賽季旅程與戰鬥通行證的基本框架，角色須在賽季界域重新創建，賽季結束後轉入永恆界域。\n\n- 核心機制「惡疫魔心」共 32 種、分四個類別，可鑲入珠寶的惡疫鑲孔取代寶石，帶來改變流派的強力效果\n- 擊敗部分腐化敵人後以封魔牢籠進行儀式，敵人會重生為全面腐化型態，擊殺後才掉落可用的心\n- 新增惡疫地道與賽季首領吞噬者瓦爾尚，另有 6 件獨特物品與 7 個傳奇精華",
+      "intro_en": "Diablo IV's first season follows the campaign as Lilith's corruption spawns the Malignant, monsters rampaging across Sanctuary. Working with Cormond, a former Cathedral of Light priest, players investigate the strange disease and learn to turn its power against itself. The season also established the Seasonal Realm, Season Journey, and Battle Pass framework that later seasons would build on, with seasonal characters transferring to the Eternal Realm when it ended.\n\n- 32 Malignant Hearts in four categories socket into jewelry in place of gems, enabling build-defining effects\n- Partly Corrupted foes must be ritually captured with the Cage of Binding, reborn Fully Corrupted, then slain for their Heart\n- New Malignant Tunnels, the boss Varshan, six Uniques, and seven Legendary Aspects",
+      "sources": [
+        {
+          "title": "Malignance Runs Rampant in the First Season of Diablo IV — Blizzard News",
+          "url": "https://news.blizzard.com/en-us/article/23967322/malignance-runs-rampant-in-the-first-season-of-diablo-iv"
+        },
+        {
+          "title": "Diablo 4's Season of the Malignant adds new builds on July 20 — Polygon",
+          "url": "https://www.polygon.com/23786136/diablo-4-season-of-the-malignant-start-date-details-hearts/"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-2",
+      "name_en": "Season of Blood",
+      "name_zh": "血之賽季",
+      "version": "Season 2",
+      "start_date": "2023-10-17",
+      "end_date": "2024-01-22",
+      "intro_zh": "黑暗主宰麾下的吸血鬼大軍席捲聖休亞瑞，玩家與吸血鬼獵人艾瑞絲聯手，追查一連串謀殺背後的陰謀。本季被視為口碑翻身的一季：升級速度大幅加快、終局首領體系成形，遊戲也同步登上 Steam。玩家以敵人的鮮血餵養自身，換取原本屬於獵食者的力量，獵人與獵物的界線因此變得模糊。\n\n- 核心機制「吸血鬼異能」共 22 種，以強效鮮血解鎖與升級，並需搭配帶有凶暴、神性、永恆三種血契的防具啟動\n- 賽季活動「血宴」在開放世界輪替出現，收割獵人聲譽換取獎勵\n- 新增 5 名可定向刷取獨特與超強獨特物品的終局首領，季中另有「齊爾的屠宰場」高難度挑戰",
+      "intro_en": "An army of vampires serving a Dark Master sweeps across Sanctuary, and players join vampire hunter Erys to uncover the plot behind a string of murders. Widely seen as a turnaround season, it sped up leveling, established the endgame boss ladder, and coincided with the game's Steam launch. By feeding on their enemies' blood, players wield the predators' own power, blurring the line between hunter and hunted.\n\n- 22 Vampiric Powers unlocked and upgraded with Potent Blood, activated by Pact Armor bearing Ferocity, Divinity, or Eternity pacts\n- The Blood Harvest seasonal event rotates through the open world, rewarding Hunter's Acclaim\n- Five new endgame bosses for targeted Unique farming, plus the Abattoir of Zir challenge later in the season",
+      "sources": [
+        {
+          "title": "Bite Down on Darkness in Season of Blood — Blizzard News",
+          "url": "https://news.blizzard.com/en-gb/article/24009152/bite-down-on-darkness-in-season-of-blood"
+        },
+        {
+          "title": "在「血之賽季」中緊緊咬住黑暗 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/diablo4/24009152/"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-3",
+      "name_en": "Season of the Construct",
+      "name_zh": "魔動機賽季",
+      "version": "Season 3",
+      "start_date": "2024-01-23",
+      "end_date": "2024-05-13",
+      "intro_zh": "佐頓庫勒與卡爾蒂姆的阿育贊昔日打造的遠古裝置「織法機」落入惡魔墨法斯之手，機械魔動機大軍自卡基斯坦黃沙之下湧出。玩家進駐地下城鎮傳送廳，與阿育贊合作深入密庫，阻止墨法斯把織法機變成征服聖休亞瑞的武器。本季也是首度出現可自訂的同伴，並帶來排行榜競爭；原訂較短的檔期後來延長，成為早期最長的一季。\n\n- 賽季同伴「機奴」可裝備 2 顆控制石決定攻擊、6 顆調諧石強化效果，共有 12 種控制石與 27 種調諧石\n- 新地城類型「密庫」充滿元素機關，帶著佐頓的結界深入才能開啟衛織寶箱\n- 季中推出每週輪替、附排行榜的「試煉場」；地獄浪潮改為近乎全天開放",
+      "intro_en": "The Loom, an ancient device built by Zoltun Kulle and Ayuzhan of Caldeum, has fallen to the demon Malphas, whose mechanical Constructs pour from beneath Kehjistan's sands. From the underground hub of Gatehall, players delve into Vaults with Ayuzhan to stop Malphas from turning the Loom into a weapon of conquest. The season introduced the game's first customizable companion and leaderboard competition, and an extension made it one of the longest early seasons.\n\n- The Seneschal Companion equips two Governing Stones for attacks and six Tuning Stones to enhance them, from pools of 12 and 27\n- Vaults, a new dungeon type full of elemental hazards, reward preserving Zoltun's Warding to open Warded Chests\n- The Gauntlet added a weekly rotating leaderboard dungeon; Helltides became nearly always active",
+      "sources": [
+        {
+          "title": "Unearth a Looming Threat in Season of the Construct — Blizzard News",
+          "url": "https://news.blizzard.com/en-gb/article/24053482/unearth-a-looming-threat-in-season-of-the-construct"
+        },
+        {
+          "title": "在魔動機賽季中找出即將逼近的威脅 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/diablo4/24053482/"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-4",
+      "name_en": "Loot Reborn",
+      "name_zh": "尋寶重生",
+      "version": "Season 4",
+      "start_date": "2024-05-14",
+      "end_date": "2024-08-05",
+      "intro_zh": "第 4 賽季不走借用力量路線，而是徹底重做物品系統，並同時影響賽季與永恆界域，被視為遊戲上市以來最大的一次轉向。掉落數量減少但品質提高，屬性簡化到一眼能判斷好壞，複雜的自訂則移交給全新的製作系統。玩家同時與傭兵團鐵狼衛隊並肩作戰，迎戰重生後的地獄浪潮。\n\n- 「淬鍊」以配方為裝備附加自選類別屬性；「精鑄」以秘域魔境材料逐級強化全部屬性，特定階級大幅強化單一屬性\n- 力量聖典改為永久收藏傳奇威能最佳版本，強力屬性讓稀有掉落更有價值\n- 地獄浪潮加入威脅計量與魔裔獵殺；新增終局「工藝師秘域魔境」與首領安達莉爾",
+      "intro_en": "Season 4 skipped borrowed power and instead overhauled itemization across both Seasonal and Eternal Realms, the game's biggest course correction since launch. Fewer items drop, but each is easier to judge at a glance, while deep customization moved into new crafting systems. Players also fight beside the Iron Wolves mercenaries against a reborn Helltide.\n\n- Tempering adds chosen-category affixes from manuals; Masterworking ranks up all affixes, with big boosts to one affix every four ranks\n- The Codex of Power permanently stores the best version of each Legendary Aspect, and Greater Affixes make rare drops exciting\n- Helltides gained a Threat meter and Hellborne hunts; the Pit of Artificers and Andariel joined the endgame",
+      "sources": [
+        {
+          "title": "在第 4 賽季：尋寶重生中創造你的傳說 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/article/24077223/4"
+        },
+        {
+          "title": "Diablo IV's Next Season Is Full Of Changes To Make Players Care Again — Kotaku",
+          "url": "https://kotaku.com/diablo-4-loot-reborn-season-4-release-date-patch-notes-1851449174"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-5",
+      "name_en": "Season of the Infernal Hordes",
+      "name_zh": "煉獄大軍賽季",
+      "version": "Season 5",
+      "start_date": "2024-08-06",
+      "end_date": "2024-10-06",
+      "intro_zh": "在首部資料片《憎恨之軀》推出前的短季中，地獄軍團以一波波攻勢正面壓境。玩家在賽季與永恆界域都能挑戰全新的波次模式「煉獄大軍」，在有限復活次數下撐過限時攻勢，並在每一波之間抉擇恩澤與災禍並存的煉獄獻禮，讓挑戰與獎勵一起疊高。本季也為資料片的憎恨主題鋪路，超強獨特物品更名為秘傳獨特物品。\n\n- 煉獄大軍以煉獄羅盤開啟，每波 60 秒，蒐集烈焰魔魂在結尾兌換地獄戰利品，最終迎戰墮落議會\n- 賽季界域另有地獄裂口地城，淺嚐大軍機制並推進賽季進度\n- 推出超過 50 種全新獨特與傳奇物品，賽季結束後仍可取得",
+      "intro_en": "In the short season before the Vessel of Hatred expansion, Hell's legions attack in relentless waves. The new Infernal Hordes mode, available on both Seasonal and Eternal Realms, pits players against timed waves with limited revives, choosing Infernal Offers between waves that stack boons and banes so challenge and reward rise together. The season also set up the expansion's hatred theme, and Uber Uniques became Mythic Uniques.\n\n- Infernal Compasses open the Hordes: 60-second waves, Burning Aether to spend on Spoils of Hell, and a Fell Council finale\n- Hellbreach dungeons on the Seasonal Realm preview the mode and advance seasonal progression\n- Over 50 new Unique and Legendary items, still obtainable after the season ended",
+      "sources": [
+        {
+          "title": "Slay Endless Demons in Season of The Infernal Hordes — Blizzard News",
+          "url": "https://news.blizzard.com/en-us/article/24119591/slay-endless-demons-in-season-of-the-infernal-hordes"
+        },
+        {
+          "title": "在煉獄大軍賽季斬殺無數惡魔 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/diablo4/24119591/"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-6",
+      "name_en": "Season of Hatred Rising",
+      "name_zh": "憎恨崛起賽季",
+      "version": "Season 6",
+      "start_date": "2024-10-07",
+      "end_date": "2025-01-20",
+      "intro_zh": "第 6 賽季與首部資料片《憎恨之軀》同日上線：墨菲斯托的憎恨蔓延，背負血眼傳送門的巨獸「異界行者」在各地遊走，納漢圖的叢林、新職業魂靈師與傭兵系統也隨資料片登場。基礎遊戲同時迎來等級上限 60、顛峰等級全帳號共享與全新難度系統的永久改動，賽季內容本身則不需擁有資料片也能體驗大部分，賽季旅程與戰鬥通行證同步更新。\n\n- 異界行者在各區域輪流生成，擊殺血縛守護者削弱其生命，破壞憎恨尖塔後進入傳送門挑戰「沸騰界域」\n- 沸騰蛋白石提供經驗與額外獎勵加成，是本季主要賽季消耗品\n- 資料片新增黑暗堡壘、荒城與傭兵，終局玩法大幅擴充",
+      "intro_en": "Season 6 launched alongside the first expansion, Vessel of Hatred: Mephisto's hatred spreads as colossal Realmwalkers bearing blood-eye portals stalk the land, while the jungles of Nahantu, the Spiritborn class, and Mercenaries arrive with the expansion. The base game permanently moved to level 60, account-wide Paragon, and a new difficulty system, and most seasonal content did not require owning the expansion.\n\n- Realmwalkers rotate between regions; slaying Bloodbound Guardians weakens them, and destroying Seething Spires opens the Seething Realm\n- Seething Opals grant experience and bonus rewards as the season's key consumable\n- The expansion added the Dark Citadel, Kurast Undercity, and Mercenaries, greatly expanding the endgame",
+      "sources": [
+        {
+          "title": "Conquer Colossal Foes in Season of Hatred Rising — Blizzard News",
+          "url": "https://news.blizzard.com/en-gb/article/24140803/sconfiggi-nemici-colossali-nella-stagione-dell-odio-crescente"
+        },
+        {
+          "title": "在憎恨崛起賽季征服巨碩的敵人 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/article/24140803/%EC%B9%98%EC%86%9F%EB%8A%94%2B%EC%A6%9D%EC%98%A4%EC%9D%98%2B%EC%8B%9C%EC%A6%8C%EC%97%90%EC%84%9C%2B%EA%B1%B0%EB%8C%80%ED%95%9C%2B%EC%A0%81%EC%9D%84%2B%EC%A0%95%EB%B3%B5%ED%95%98%EC%8B%AD%EC%8B%9C%EC%98%A4"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-7",
+      "name_en": "Season of Witchcraft",
+      "name_zh": "巫語賽季",
+      "version": "Season 7",
+      "start_date": "2025-01-21",
+      "end_date": "2025-04-28",
+      "intro_zh": "低語之樹上被囚禁的頭顱遭竊，哈維薩沼澤的巫師會找上玩家追查竊賊，作為交換傳授巫術咒法。脫逃的頭顱與憎惡體融合為腐化首級，在各地獵頭區域遊蕩。本季被視為《憎恨之軀》後第一個完整賽季，除了借用力量，也帶來玩家長久要求的武裝庫，讓整套流派配置可以儲存與一鍵切換，賽季旅程獎勵也隨之更新。\n\n- 巫術咒法分邪異、靈智、增長與衰亡等派別，以躁動腐化提升巫師會聲望解鎖與強化\n- 「獵頭」活動狩獵腐化首級，交還頭顱換取玄奧寶石，部分寶石致敬《暗黑破壞神 III》效果\n- 武裝庫永久上線，可保存裝備、技能與顛峰配置並快速切換",
+      "intro_en": "The heads imprisoned on the Tree of Whispers have been stolen, and the witches of Hawezar ask players to hunt the thief in exchange for Witchcraft Powers. The escaped heads fuse with abominations as Headrotten roaming Headhunt zones. The first full post-expansion season also delivered the long-requested Armory, letting players save and swap entire builds at once.\n\n- Witchcraft Powers span Eldritch, Psyche, and Growth & Decay schools, unlocked through Coven reputation earned with Restless Rot\n- Headhunts track down Headrotten; returning heads earns Occult Gems, some echoing Diablo III effects\n- The Armory permanently arrived, storing gear, skills, and Paragon setups for instant swapping",
+      "sources": [
+        {
+          "title": "Master the Occult in Season of Witchcraft — Blizzard News",
+          "url": "https://news.blizzard.com/en-us/article/24167111/master-the-occult-in-season-of-witchcraft"
+        },
+        {
+          "title": "Diablo 4 Season 7 goes mystical with Season of Witchcraft — Destructoid",
+          "url": "https://www.destructoid.com/diablo-4-season-7-goes-mystical-with-season-of-witchcraft/"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-8",
+      "name_en": "Belial's Return",
+      "name_zh": "彼列歸來",
+      "version": "Season 8",
+      "start_date": "2025-04-29",
+      "end_date": "2025-06-30",
+      "intro_zh": "謊言之王彼列重返聖休亞瑞，幻影怪物隨之蔓延，虛實界線逐漸模糊。玩家與退隱的費斯傑利法師莎伊娜、自稱光明聖教騎士的杰里厄斯合作追查真相。本季主題是首領戰：巢穴首領體系重製，彼列永久加入名單，玩家更能奪取各首領的招牌能力為己所用；戰鬥通行證也改制為可自選順序的聖物箱，是內容密度很高的一季。\n\n- 「首領能力」共 24 種，每種含主要與修飾效果，可裝備 1 個主要加 3 個修飾，自由混搭\n- 幻影入侵事件在開放世界輪替，擊退幻影累積揭露者之誓聲望\n- 巢穴首領分初階、高階、崇高三級；《烙印勇士》合作造型同期登場",
+      "intro_en": "Belial, Lord of Lies, returns to Sanctuary as Apparition monsters spread and the line between real and false blurs. Players investigate alongside retired Vizjerei mage Sayeena and self-styled Cathedral knight Jarius. The season centered on boss fights: the Lair Boss system was reworked, Belial joined it permanently, and players could steal signature boss abilities for themselves, while the Battle Pass became choose-your-order Reliquaries.\n\n- 24 Boss Powers, each with a Main and Modifier effect; equip one Main plus three Modifiers in any combination\n- Apparition Incursions rotate through the open world, earning Unveiler's Oath reputation\n- Lair Bosses split into Initiate, Greater, and Exalted tiers; a Berserk collaboration ran alongside",
+      "sources": [
+        {
+          "title": "Combat Deception in Season 8: Belial's Return — Blizzard News",
+          "url": "https://news.blizzard.com/en-us/article/24189530/combat-deception-in-season-8-belials-return"
+        },
+        {
+          "title": "在「第 8 賽季：彼列歸來」破除欺瞞 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/article/24189530/8"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-9",
+      "name_en": "Sins of the Horadrim",
+      "name_zh": "赫拉迪姆之罪",
+      "version": "Season 9",
+      "start_date": "2025-07-01",
+      "end_date": "2025-09-22",
+      "intro_zh": "德魯伊比歐娜必須收拾多南當年封印阿斯塔洛的後果：灌注惡血的遺物散落各地，若落入惡魔之手，阿斯塔洛將重返聖休亞瑞。玩家淨化遺物、探索赫拉迪姆密藏室，並學習把咒法連結到自身技能上。本季同時永久更新惡夢地城，讓這個老牌終局活動重新成為刷寶主場，昇華惡夢則把三座地城串成連續挑戰，賽季聲望面板同步推進。\n\n- 「赫拉迪姆咒法」由觸媒、注能、秘奧三要素組成，連結技能釋放雙重攻擊，可自由自訂\n- 赫拉迪姆密藏室是惡夢地城內的迷你地城，產出赫拉迪姆學識與藥劑\n- 「昇華惡夢」連打三座詞綴疊加的惡夢地城，終點迎戰崇高阿斯塔洛",
+      "intro_en": "Druid Bryona must deal with the fallout of Donan's sealing of Astaroth: Blood Relics infused with his corruption are scattered abroad, and if demons claim them, Astaroth returns. Players cleanse the relics, explore Horadric Strongrooms, and learn to bind spellcraft to their own skills. Nightmare Dungeons also received permanent updates, returning the veteran endgame activity to the farming spotlight, with Escalating Nightmares chaining three dungeons together.\n\n- Horadric Spells combine Catalyst, Infusion, and Arcana, linked to skills for customizable double attacks\n- Horadric Strongrooms are micro-dungeons inside Nightmare Dungeons yielding Horadric Knowledge and Phials\n- Escalating Nightmares chain three affix-stacking dungeons ending in an exalted Astaroth fight",
+      "sources": [
+        {
+          "title": "Purge the Sins of the Horadrim — Blizzard News",
+          "url": "https://news.blizzard.com/en-gb/article/24215863/purge-the-sins-of-the-horadrim"
+        },
+        {
+          "title": "淨化赫拉迪姆之罪 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/article/24215863/%E6%B7%A8%E5%8C%96%E8%B5%AB%E6%8B%89%E8%BF%AA%E5%A7%86%E4%B9%8B%E7%BD%AA"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-10",
+      "name_en": "Season of Infernal Chaos",
+      "name_zh": "煉獄混沌賽季",
+      "version": "Season 10",
+      "start_date": "2025-09-23",
+      "end_date": "2025-12-10",
+      "intro_zh": "墨菲斯托的現身弱化了聖休亞瑞與烈焰地獄之間的帷幕，墮落議會逃出地獄，在各地撕開混沌裂隙。玩家與費斯賈塔刺客夏恩追查裂隙源頭，並迎戰以混沌領主之姿歸來的霸圖克。本季把煉獄大軍永久重製，混沌浪潮與新首領戰留存至今；賽季限定的混沌護甲則讓獨特物品的威能出現在意想不到的裝備欄位，徹底打亂配裝邏輯。\n\n- 封印混沌裂隙累積費斯賈塔尊榮，解鎖魔法、稀有、傳奇混沌特長，苦痛階級擊敗霸圖克得獨特特長\n- 混沌護甲把獨特威能移到其他欄位，開啟全新流派組合\n- 煉獄大軍加入混沌浪潮與混沌怪物，結尾可選擇挑戰霸圖克取代墮落議會",
+      "intro_en": "Mephisto's presence weakens the veil between Sanctuary and the Burning Hells, letting the Fell Council escape and tear Chaos Rifts across the land. Players hunt the rifts' source with Viz-Jaq'taar assassin Shyan and face Bartuc returned as Lord of Chaos. Infernal Hordes was permanently rebuilt with Chaos Waves and a new boss fight, while seasonal Chaos Armor put Unique powers in unexpected slots, upending build logic.\n\n- Sealing Chaos Rifts earns Viz-Jaq'taar Veneration to unlock Magic, Rare, and Legendary Chaos Perks; Torment Bartuc grants Unique perks\n- Chaos Armor moves Unique powers to different slots, enabling entirely new build combinations\n- Infernal Hordes gained Chaos Waves and Chaos Monsters, with Bartuc as an optional finale instead of the Fell Council",
+      "sources": [
+        {
+          "title": "在煉獄混沌賽季整裝集結、對抗地獄 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/article/24226702/%E5%9C%A8%E7%85%89%E7%8D%84%E6%B7%B7%E6%B2%8C%E8%B3%BD%E5%AD%A3%E6%95%B4%E8%A3%9D%E9%9B%86%E7%B5%90%E3%80%81%E5%B0%8D%E6%8A%97%E5%9C%B0%E7%8D%84"
+        },
+        {
+          "title": "Diablo 4's Season 10 Adds Infernal Chaos to the End-Game Helltides — Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2025/09/24/diablo-4-season-10-infernal-chaos-helltides-endgame"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-11",
+      "name_en": "Season of Divine Intervention",
+      "name_zh": "神聖干涉賽季",
+      "version": "Season 11",
+      "start_date": "2025-12-11",
+      "end_date": "2026-03-10",
+      "intro_zh": "阿茲莫丹率領從惡魔王再度入侵，彼列、安達莉爾與都瑞爾各據一方，天使哈德爾則降下神聖贈禮助玩家反擊。本季同時是物品旅程的第二次大改：淬鍊不再隨機、精鑄路徑線性化，防禦與名望系統一併重製，賽季旅程改為附晉階地城的賽季階級。季中魔域高塔與天梯榜以 Beta 形式回歸，聖騎士也隨資料片預購提前登場。\n\n- 「神聖贈禮」分腐化與淨化兩面，鑲入面板內外決定啟動哪一面；擊敗從惡魔王取得腐化精華製作贈禮\n- 「聖化」是裝備最後一道工序，賦予隨機強力屬性但永久鎖定物品\n- 從惡魔王進駐地獄浪潮、秘域魔境與荒城，阿茲莫丹成為世界首領",
+      "intro_en": "Azmodan leads the Lesser Evils in a renewed invasion, with Belial, Andariel, and Duriel holding their own territories, while the angel Hadriel grants Divine Gifts to fight back. The season also brought the second great item-journey overhaul: deterministic Tempering, linear Masterworking, reworked defenses and Renown, and Season Ranks with Capstone Dungeons replacing the Journey. The Tower and Leaderboards returned in beta mid-season, and the Paladin arrived early via expansion pre-purchase.\n\n- Divine Gifts have Corrupted and Purified sides; slotting inside or outside the panel chooses which activates, crafted from Lesser Evil essence\n- Sanctification is a final crafting step granting a random powerful property while permanently locking the item\n- Lesser Evils occupy Helltides, the Pit, and the Undercity, with Azmodan as a World Boss",
+      "sources": [
+        {
+          "title": "Vanquish the Lesser Evils in Season of Divine Intervention — Blizzard News",
+          "url": "https://news.blizzard.com/en-us/article/24244465/vanquish-the-lesser-evils-in-season-of-divine-intervention"
+        },
+        {
+          "title": "在神聖干涉賽季擊敗從惡魔王 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/article/24244465/%E5%9C%A8%E7%A5%9E%E8%81%96%E5%B9%B2%E6%B6%89%E8%B3%BD%E5%AD%A3%E6%93%8A%E6%95%97%E5%BE%9E%E6%83%A1%E9%AD%94%E7%8E%8B"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-12",
+      "name_en": "Season of Slaughter",
+      "name_zh": "屠戮賽季",
+      "version": "Season 12",
+      "start_date": "2026-03-11",
+      "end_date": "2026-04-26",
+      "intro_zh": "一場扭曲的實驗喚醒無法抗拒的黑暗衝動，玩家首度能化身系列標誌性敵人「屠夫」，以整套屠夫技能把怪物剁成肉泥。本季是迎接第二部資料片《憎恨之王》前的短季，節奏刻意輕快：連殺系統自《暗黑破壞神 III》回歸，染血物品與染血徽記讓終局活動多了一層血腥風險，屠夫本人也永久加入巢穴首領名單，整體節奏明快俐落。\n\n- 變身屠夫三途徑：地獄浪潮屠戮聖壇、憎恨之原屠殺典儀、全程屠夫形態的屠宰場活動\n- 五級連殺系統以快速擊殺累積經驗與賽季聲望，死亡重置\n- 染血徽記帶有「無情屠夫」詞綴，屠夫會在活動中無止境追殺玩家",
+      "intro_en": "A twisted experiment awakens an irresistible dark urge: for the first time, players can become the series' iconic Butcher, carving monsters apart with a full Butcher skill bar. A deliberately lean short season before the Lord of Hatred expansion, it brought back Killstreaks from Diablo III, added Bloodied items and sigils for extra risk in endgame activities, and made the Butcher a permanent Lair Boss.\n\n- Three ways to transform: Shrines of Slaughter in Helltides, the Ceremony of Slaughter in the Fields of Hatred, and full-run Slaughterhouses\n- A five-tier Killstreak system rewards rapid kills with experience and reputation, reset on death\n- Bloodied Sigils carry the Relentless Butcher affix, sending an endlessly respawning Butcher after you",
+      "sources": [
+        {
+          "title": "在屠戮賽季中化身為屠夫 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/article/24244648/%25E5%259C%25A8%25E5%25B1%25A0%25E6%2588%25AE%25E8%25B3%25BD%25E5%25AD%25A3%25E4%25B8%25AD%25E5%258C%2596%25E8%25BA%25AB%25E7%2582%25BA%25E5%25B1%25A0%25E5%25A4%25AB"
+        },
+        {
+          "title": "You can literally become The Butcher in Diablo 4 Season 12 — Blizzard Watch",
+          "url": "https://blizzardwatch.com/2026/03/11/killstreaks-coming-diablo-4-patch-2-6/"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-13",
+      "name_en": "Season of Reckoning",
+      "name_zh": "審判賽季",
+      "version": "Season 13",
+      "start_date": "2026-04-27",
+      "end_date": "2026-06-29",
+      "intro_zh": "審判賽季與第二部資料片《憎恨之王》同日推出，玩家前往斯寇伐斯與墨菲斯托展開最終決戰。由於資料片本身帶來海量永久系統，本季刻意不設賽季專屬劇情或借用力量，改以賽季階級、祝福與天梯榜承接進度，讓新職業術士與聖騎士、技能樹重製與終局新制成為主角。等級上限提高至 70，苦痛難度擴充至 12 級。\n\n- 「征戰計畫」把最多五種終局活動串成自訂清單，每種活動有專屬天賦樹可改造玩法與獎勵\n- 赫拉迪姆方塊回歸，可重骰屬性、製作咒符與秘傳獨特物品；戰利品篩選器同步上線\n- 「憎恨迴響」是稀有的無盡波次挑戰，難度隨波次無上限攀升",
+      "intro_en": "Season of Reckoning launched with the second expansion, Lord of Hatred, taking players to Skovos for a final stand against Mephisto. Because the expansion itself delivered a flood of permanent systems, the season deliberately had no seasonal story or borrowed power, carrying progression through Season Ranks, Blessings, and Leaderboards while the Warlock and Paladin classes, skill-tree rework, and new endgame took center stage. The level cap rose to 70 and Torment expanded to tier 12.\n\n- War Plans chain up to five endgame activities into a custom playlist, each with its own tree modifying play and rewards\n- The Horadric Cube returned for affix rerolls, Charm crafting, and Mythic crafting, alongside a loot filter\n- Echoing Hatred is a rare endless-wave challenge scaling without limit",
+      "sources": [
+        {
+          "title": "準備迎接最終決戰：《憎恨之王》即將到來 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/article/24267729/%25E6%25BA%2596%25E5%2582%2599%25E8%25BF%258E%25E6%258E%25A5%25E6%259C%2580%25E7%25B5%2582%25E6%25B1%25BA%25E6%2588%25B0%25EF%25BC%259A%25E3%2580%258A%25E6%2586%258E%25E6%2581%25A8%25E4%25B9%258B%25E7%258E%258B%25E3%2580%258B%25E5%258D%25B3%25E5%25B0%2587%25E5%2588%25B0%25E4%25BE%2586"
+        },
+        {
+          "title": "Diablo 4 Season 13 Lord of Hatred Overview — Wowhead",
+          "url": "https://www.wowhead.com/diablo-4/guide/gameplay/season-13-overview"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-14",
+      "name_en": "Season of Death Awakening",
+      "name_zh": "死亡甦醒賽季",
+      "version": "Season 14",
+      "start_date": "2026-06-30",
+      "end_date": "2026-09-14",
+      "intro_zh": "墨菲斯托敗北後，死亡邪教烏洛薩爾在札賓寨暗中活動，黑暗儀式在聖休亞瑞各地撕開混沌界裂口，亡者族群「甦生者」自裂口湧出。玩家追查邪教源頭、維持裂口開啟以累積獎勵，並迎戰賽季巢穴首領腐化奪魂者。本季也是《憎恨之王》後第一個完整賽季，秘傳獨特物品全面重製，魔域高塔與天梯榜正式結束 Beta，獨行模式同步登場。\n\n- 混沌界裂口分三級，維持開啟越久獎勵越多；高階裂口可召喚異界行者，開啟亡歿之廳\n- 「秘傳獨特 3.0」讓任何獨特物品都能成為秘傳品質，可由掉落或以混沌界碎片在方塊製作\n- 獨行模式為普通與專家級角色提供獨立天梯榜",
+      "intro_en": "After Mephisto's defeat, the Úllo Sar death cult operates from Zarbinzet, its dark rituals tearing Pandemonium Ruptures across Sanctuary as the undead Risen pour through. Players hunt the cult, keep Ruptures open to build rewards, and face the seasonal Lair Boss, the Corrupted Reaper. The first full post-expansion season also reworked Mythic Uniques, brought the Tower and Leaderboards out of beta, and added Solo Self-Found mode.\n\n- Three tiers of Pandemonium Ruptures reward keeping them open; higher tiers summon Realmwalkers leading to Deathtoll Chambers\n- Mythic Uniques 3.0 lets any Unique become Mythic quality, by drop or crafted with Pandemonium Fragments in the Cube\n- Solo Self-Found adds separate leaderboards for Normal and Hardcore characters",
+      "sources": [
+        {
+          "title": "在死亡甦醒賽季中獵殺死亡邪教 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/article/24268702/%E5%9C%A8%E6%AD%BB%E4%BA%A1%E7%94%A6%E9%86%92%E8%B3%BD%E5%AD%A3%E4%B8%AD%E7%8D%B5%E6%AE%BA%E6%AD%BB%E4%BA%A1%E9%82%AA%E6%95%99"
+        },
+        {
+          "title": "Season 14: Everything You Need To Know About Death Awakening — Mobalytics",
+          "url": "https://mobalytics.gg/diablo-4/guides/diablo-4-season-14-death-awakening"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-15",
+      "name_en": "Season of Hell's Legacy",
+      "name_zh": "地獄餘燼賽季",
+      "version": "Season 15",
+      "start_date": "2026-09-15",
+      "end_date": "2026-11-30",
+      "intro_zh": "地獄餘燼賽季是《暗黑破壞神》30 週年慶典的核心：死亡邪教的儀式把迷失時光的靈魂拉回聖休亞瑞，迪卡‧凱恩的亡魂與三名黑暗流浪者一同歸來。玩家在凱恩引導下重訪崔斯特姆大教堂、世界之石大廳與憎恨囚牢，擊敗三大罪惡之源的回聲，贖回流浪者的靈魂，並選擇背負其中一塊靈魂裂片。本季同時登陸 Nintendo Switch 2，九樣傳承獨特物品永久加入遊戲。\n\n- 「靈魂裂片」三選一背負：迪亞布羅、巴爾或墨菲斯托的力量週期性爆發，但對該魔王更脆弱\n- 「白日夢魘」以三種規模重現歷代經典遭遇，另有八種賽季限定靈魂裂片寶石\n- 喬丹之石等傳承獨特物品、乳牛島與哞菲斯托等秘密內容回歸",
+      "intro_en": "Season of Hell's Legacy headlined Diablo's 30th anniversary: the death cult's rituals pull souls lost in time back to Sanctuary, returning Deckard Cain and three dark wanderers. Guided by Cain, players revisit Tristram Cathedral, the Worldstone Chamber, and the Durance of Hate, defeat echoes of the three Prime Evils to redeem the wanderers, and choose one Splinter of Evil to bear. The season also launched on Nintendo Switch 2, with nine Legacy Uniques joining permanently.\n\n- Bear one Splinter of Evil — Diablo, Baal, or Mephisto — for periodic Iconic Power eruptions, at the cost of vulnerability to that Prime Evil\n- Waking Nightmares recreate classic encounters at three scales, alongside eight seasonal Soul Splinter gems\n- Legacy Uniques like the Stone of Jordan returned, with secrets including the Cow Level and the Cow King Mephisto",
+      "sources": [
+        {
+          "title": "直搗地獄餘燼賽季，歡慶《暗黑破壞神》30 週年 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/article/24295394/30"
+        },
+        {
+          "title": "Diablo's Next Era Revealed at BlizzCon 2026: Opening Ceremonies Recap — Blizzard News",
+          "url": "https://news.blizzard.com/en-gb/article/24301509/diablos-next-era-revealed-at-blizzcon-2026-opening-ceremonies-recap"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "season-16",
+      "name_en": "Season of Tyrael's Gambit",
+      "name_zh": "泰瑞爾的險局賽季",
+      "version": "Season 16",
+      "start_date": "2026-12-01",
+      "end_date": null,
+      "intro_zh": "目前進行中的第 16 賽季中，玩家與泰瑞爾並肩調查烏洛薩爾死亡邪教的神祕領袖，阻止邪教奪取聖休亞瑞。腐化奪魂者帶著崩裂奪魂者歸來，兩名奪魂者聯手作戰，成為賽季任務線後可重複挑戰的雙首領巢穴戰。本季主軸是讓玩家自己決定終局怎麼刷：征戰計畫新增兩套天賦樹，地獄餘燼賽季多項受歡迎內容也永久保留，結束日期尚未公布。\n\n- 「征戰計畫戰術」提高偏好活動與獎勵出現權重；「泰瑞爾的恩澤」調整賽季成長與非戰鬥增益，兩樹賽季後保留\n- 「赫拉迪姆物品」的專屬屬性改變咒盤套裝效果，開啟新的配裝搭配\n- 地獄浪潮改為全天接力、燼焰不再重置；大罪魔王議會、迪亞布羅世界首領與乳牛島永久化",
+      "intro_en": "In the current Season 16, players join Tyrael to investigate the Úllo Sar death cult's mysterious leader and stop the cult's takeover of Sanctuary. The Corrupted Reaper returns with the Fractured Reaper, the pair fighting together as a repeatable two-boss Lair encounter after the questline. The season is about letting players decide how their endgame runs: War Plans gains two new trees, and beloved Hell's Legacy content became permanent. No end date has been announced.\n\n- War Plans Tactics weights preferred activities and rewards; Tyrael's Boons tunes seasonal growth and non-combat perks, both staying after the season\n- Horadric Items carry affixes that alter Talisman set bonuses, opening new gear combinations\n- Helltides now relay around the clock with cinders no longer resetting; the Prime Evil council, Diablo world boss, and Cow Level became permanent",
+      "sources": [
+        {
+          "title": "在「泰瑞爾的險局賽季」中，推進對抗死亡的戰爭 — 暴雪消息",
+          "url": "https://news.blizzard.com/zh-tw/article/24316979/%E5%9C%A8%E3%80%8C%E6%B3%B0%E7%91%9E%E7%88%BE%E7%9A%84%E9%9A%AA%E5%B1%80%E8%B3%BD%E5%AD%A3%E3%80%8D%E4%B8%AD%EF%BC%8C%E6%8E%A8%E9%80%B2%E5%B0%8D%E6%8A%97%E6%AD%BB%E4%BA%A1%E7%9A%84%E6%88%B0%E7%88%AD"
+        },
+        {
+          "title": "Blizzard Reveals Diablo IV Season of Tyrael's Gambit, Launching December 1 — GamesHub",
+          "url": "https://www.gameshub.com/news/article/diablo-4-season-16-tyraels-gambit-december-1-2932833/"
+        }
+      ],
+      "status": "final",
+      "updated_at": "2026-12-19"
+    }
+  ]
+}
