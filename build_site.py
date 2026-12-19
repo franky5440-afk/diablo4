@@ -110,11 +110,23 @@ def _load_chapters(src: Path, filenames: list, id_prefix: str = "ch") -> list:
         title = chapter_title(raw, Path(fname).stem)
         MD.reset()
         html = MD.convert(raw)
+        # 英文版鏡像在 content/story/en/（同相對路徑同檔名），缺檔 fallback 中文
+        en_path = STORY_SRC / "en" / path.relative_to(STORY_SRC)
+        title_en, html_en = title, html
+        if en_path.exists():
+            raw_en = _strip_editor_notes(en_path.read_text(encoding="utf-8"))
+            title_en = chapter_title(raw_en, title)
+            MD.reset()
+            html_en = MD.convert(raw_en)
         chapters.append({
             "id": chapter_id(fname, prefix=id_prefix),
             "file": fname,
             "title": title,
             "html": html,
+            "title_zh": title,
+            "html_zh": html,
+            "title_en": title_en,
+            "html_en": html_en,
         })
     return chapters
 
@@ -165,7 +177,10 @@ def build_story() -> dict:
             "id": "main",
             "title": "本篇",
             "short_title": "本篇",
+            "title_en": "Main Campaign",
+            "short_title_en": "Main",
             "blurb": "涅維斯克漂泊 → 憎恨王座與終章餘燼",
+            "blurb_en": "From drifting into Nevesk to the Throne of Hatred and the embers of the finale",
             "chapters": main_chapters,
             "chapter_count": len(main_chapters),
         },
@@ -173,7 +188,10 @@ def build_story() -> dict:
             "id": "dlc01",
             "title": "DLC01 憎恨之軀",
             "short_title": "憎恨之軀",
+            "title_en": "DLC01 Vessel of Hatred",
+            "short_title_en": "Vessel of Hatred",
             "blurb": "奈芮爾攜石入納罕圖 → 憎恨先驅與崔凡克終幕",
+            "blurb_en": "Neyrelle carries the stone into Nahantu, toward the Harbinger of Hatred and the finale at Travincal",
             "chapters": dlc01_chapters,
             "chapter_count": len(dlc01_chapters),
         },
@@ -181,7 +199,10 @@ def build_story() -> dict:
             "id": "dlc02",
             "title": "DLC02 憎恨之王",
             "short_title": "憎恨之王",
+            "title_en": "DLC02 Lord of Hatred",
+            "short_title_en": "Lord of Hatred",
             "blurb": "納罕圖餘燼 → 斯科沃斯創生之池與墨菲斯托真身",
+            "blurb_en": "From the embers of Nahantu to the Pool of Creation on Skovos and Mephisto unveiled",
             "chapters": dlc02_chapters,
             "chapter_count": len(dlc02_chapters),
         },

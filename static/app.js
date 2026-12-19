@@ -544,9 +544,16 @@ function initFaq() {
 }
 
 const STORY_SPOILER = {
-  main: "本章回小說體長稿含主線關鍵劇情。未通關或不欲知曉劇情者請勿閱讀。繼續瀏覽即視為接受劇透。原創敘事改寫，非官方劇本。",
-  dlc01: "本卷為擴充《憎恨之軀》（Vessel of Hatred）。含本篇終章之後奈芮爾、納罕圖與憎恨先驅關鍵走向。未通關本篇或 DLC、或不欲劇透者請勿閱讀。原創敘事改寫，非官方劇本。",
-  dlc02: "本卷為擴充《憎恨之王》（Lord of Hatred）。含納罕圖餘燼至斯科沃斯創生之池與墨菲斯托真身。未通關前卷或 DLC、或不欲劇透者請勿閱讀。原創敘事改寫，非官方劇本。",
+  zh: {
+    main: "本章回小說體長稿含主線關鍵劇情。未通關或不欲知曉劇情者請勿閱讀。繼續瀏覽即視為接受劇透。原創敘事改寫，非官方劇本。",
+    dlc01: "本卷為擴充《憎恨之軀》（Vessel of Hatred）。含本篇終章之後奈芮爾、納罕圖與憎恨先驅關鍵走向。未通關本篇或 DLC、或不欲劇透者請勿閱讀。原創敘事改寫，非官方劇本。",
+    dlc02: "本卷為擴充《憎恨之王》（Lord of Hatred）。含納罕圖餘燼至斯科沃斯創生之池與墨菲斯托真身。未通關前卷或 DLC、或不欲劇透者請勿閱讀。原創敘事改寫，非官方劇本。",
+  },
+  en: {
+    main: "This serialized retelling contains key main-campaign plot points. Do not read if you have not finished the campaign or wish to avoid spoilers. Continuing means you accept spoilers. An original narrative retelling, not an official script.",
+    dlc01: "This volume covers the Vessel of Hatred expansion: Neyrelle, Nahantu, and the Harbinger of Hatred after the main finale. Do not read if you have not finished the campaign or the DLC. An original narrative retelling, not an official script.",
+    dlc02: "This volume covers the Lord of Hatred expansion, from the embers of Nahantu to the Pool of Creation on Skovos and Mephisto unveiled. Do not read if you have not finished the previous volumes. An original narrative retelling, not an official script.",
+  },
 };
 
 let storyState = { data: null, volumeId: "main" };
@@ -581,17 +588,19 @@ function renderStoryVolume(volumeId) {
       `<button type="button" class="story-volume-btn${v.id === vol.id ? " active" : ""}" data-volume="${esc(v.id)}" role="tab" aria-selected="${v.id === vol.id ? "true" : "false"}">${esc(v.short_title || v.title)}</button>`
     ).join("");
   }
+  const volShort = (state.lang === "en" && (vol.short_title_en || vol.title_en)) || vol.short_title || vol.title;
+  const volBlurb = (state.lang === "en" && vol.blurb_en) || vol.blurb;
   if (blurb) {
-    if (vol.blurb) {
+    if (volBlurb) {
       blurb.hidden = false;
-      blurb.textContent = vol.blurb;
+      blurb.textContent = volBlurb;
     } else {
       blurb.hidden = true;
       blurb.textContent = "";
     }
   }
   if (spoilerText) {
-    spoilerText.textContent = STORY_SPOILER[vol.id] || STORY_SPOILER.main;
+    spoilerText.textContent = (STORY_SPOILER[state.lang] || STORY_SPOILER.zh)[vol.id] || STORY_SPOILER.zh.main;
   }
 
   if (!chapters.length) {
@@ -604,17 +613,17 @@ function renderStoryVolume(volumeId) {
   const totalCh = volumes.reduce((n, v) => n + (v.chapter_count || (v.chapters || []).length), 0);
   if (meta) {
     meta.textContent = volumes.length > 1
-      ? t("storyMetaVol", vol.short_title || vol.title, chapters.length, totalCh)
+      ? t("storyMetaVol", volShort, chapters.length, totalCh)
       : t("storyMeta", story.chapter_count || chapters.length);
   }
 
-  const tocLabel = vol.id === "main" ? t("storyToc") : t("storyTocVol", vol.short_title || vol.title);
+  const tocLabel = vol.id === "main" ? t("storyToc") : t("storyTocVol", volShort);
   toc.innerHTML = `<h3 class="story-toc-title">${tocLabel}</h3><ol class="story-toc-list">${
-    chapters.map((c) => `<li><a href="#${esc(c.id)}">${esc(c.title)}</a></li>`).join("")
+    chapters.map((c) => `<li><a href="#${esc(c.id)}">${esc((state.lang === "en" && c.title_en) || c.title_zh || c.title)}</a></li>`).join("")
   }</ol>`;
   body.innerHTML = chapters.map((c) =>
     `<section class="story-chapter" id="${esc(c.id)}">
-      <div class="story-chapter-inner">${c.html}</div>
+      <div class="story-chapter-inner">${(state.lang === "en" && c.html_en) || c.html_zh || c.html}</div>
       <a class="story-back-toc" href="#storyToc">${esc(t("storyBackToc"))}</a>
     </section>`
   ).join("");
