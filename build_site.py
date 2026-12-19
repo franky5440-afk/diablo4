@@ -37,6 +37,7 @@ SECTIONS = [
     "videos_new_zh", "videos_new_en", "videos_new_ja",
     "bahamut",
     "tweets_zh", "tweets_en", "tweets_ja",
+    "faq",
     "meta",
 ]
 
@@ -338,6 +339,7 @@ LLMS_TXT = """# 暗黑破壞神4 攻略武庫 | Diablo 4 Guide Hub
 - 熱門／最新攻略影片：近 30 天熱門 TOP10 與最新發布的 YouTube 攻略影片，分中文／English／日本語。
 - 巴哈討論：巴哈姆特暗黑破壞神4哈啦板最新討論彙整。
 - X 推文：Diablo 相關 X（Twitter）推文彙整。
+- 攻略錦集：每日熱門問答純文字彙整，依新手入門／BD配裝／終局玩法／裝備詞綴／Boss機制／系統機制分類，中英雙版，附來源連結。
 - 劇情小說：暗黑破壞神4主線與 DLC 的原創敘事改寫章回小說（非官方劇本，含劇透）。
 
 ## BD 來源
@@ -411,7 +413,7 @@ def main():
     merged = {}
     for name in SECTIONS:
         p = DATA / f"{name}.json"
-        merged[name] = json.loads(p.read_text(encoding="utf-8")) if p.exists() else ([] if name != "meta" else {})
+        merged[name] = json.loads(p.read_text(encoding="utf-8")) if p.exists() else ({} if name in ("meta", "faq") else [])
 
     enrich(merged)
     story = build_story()

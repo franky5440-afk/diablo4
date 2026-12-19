@@ -15,6 +15,7 @@ SECTIONS = [
     "videos_new_zh", "videos_new_en", "videos_new_ja",
     "bahamut",
     "tweets_zh", "tweets_en", "tweets_ja",
+    "faq",
     "meta",
 ]
 
@@ -24,7 +25,7 @@ app = Flask(__name__, static_folder="static", template_folder="templates")
 def load(name):
     p = DATA / f"{name}.json"
     if not p.exists():
-        return [] if name != "meta" else {}
+        return {} if name in ("meta", "faq") else []
     try:
         return json.loads(p.read_text(encoding="utf-8"))
     except Exception:
