@@ -119,23 +119,6 @@
   "rank": 7
  },
  {
-  "id": "57c9b523ebf7dae293beb52ffac4203c",
-  "title": "MrRonit's Blazing Scream 1-70 FAST (Best Warlock Levelling Build)",
-  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-levelling-build",
-  "author": "MrRonit",
-  "updated": "Dec 01, 2026",
-  "patch": "Season 16",
-  "classes": [
-   "Warlock"
-  ],
-  "tags": [
-   "Leveling"
-  ],
-  "source": "mobalytics",
-  "found_date": "2026-12-19",
-  "rank": 8
- },
- {
   "id": "32e577f7e0e61efe3e8362e338b8ff87",
   "title": "Orbital Ball Lightning",
   "url": "https://mobalytics.gg/diablo-4/builds/ball-lightning-lurkin",
@@ -147,6 +130,23 @@
   ],
   "tags": [
    "End Game"
+  ],
+  "source": "mobalytics",
+  "found_date": "2026-12-19",
+  "rank": 8
+ },
+ {
+  "id": "57c9b523ebf7dae293beb52ffac4203c",
+  "title": "MrRonit's Blazing Scream 1-70 FAST (Best Warlock Levelling Build)",
+  "url": "https://mobalytics.gg/diablo-4/builds/blazing-scream-warlock-levelling-build",
+  "author": "MrRonit",
+  "updated": "Dec 01, 2026",
+  "patch": "Season 16",
+  "classes": [
+   "Warlock"
+  ],
+  "tags": [
+   "Leveling"
   ],
   "source": "mobalytics",
   "found_date": "2026-12-19",
